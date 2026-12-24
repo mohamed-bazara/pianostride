@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>Pianostride</string>
+	<key>CFBundleDocumentTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeName</key>
+			<string>MusicXML</string>
+			<key>CFBundleTypeRole</key>
+			<string>Viewer</string>
+			<key>LSItemContentTypes</key>
+			<array>
+				<string>com.recordare.musicxml</string>
+				<string>com.recordare.musicxml.uncompressed</string>
+				<string>public.xml</string>
+			</array>
+		</dict>
+		<dict>
+			<key>CFBundleTypeName</key>
+			<string>MIDI</string>
+			<key>CFBundleTypeRole</key>
+			<string>Viewer</string>
+			<key>LSItemContentTypes</key>
+			<array>
+				<string>public.midi-audio</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>Pianostride</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.music</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>26.0</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>Once a day Pianostride saves a backup of your progress in the hidden folder “.Tastenweg.nosync” in “Documents”, so that Time Machine includes it. Pianostride doesn't read any other files in “Documents”.</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>© 2026 Mohamed Bazara. Piano sound: Salamander Grand Piano by Alexander Holm (CC BY 3.0), shortened. Music font: Bravura (SIL OFL 1.1). Note recognition: Basic Pitch (Spotify, Apache-2.0).</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Pianostride listens through the microphone (or the audio input) to hear which keys you play on your keyboard. The notes are analyzed only on this Mac and are never sent anywhere.</string>
+</dict>
+</plist>

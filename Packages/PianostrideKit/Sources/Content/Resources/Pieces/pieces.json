@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "note": "Public-domain melodies in our own arrangements. 'unverified' until they have been compared automatically with a public-domain source (tools/verify-pieces).",
+  "pieces": [
+    {
+      "id": "ode-an-die-freude",
+      "title": "Ode to Joy",
+      "composer": "Ludwig van Beethoven",
+      "year": "1824",
+      "license": "public domain (composer † 1827); arrangement by Pianostride",
+      "sourceURL": null,
+      "verification": "unchecked",
+      "variants": [
+        { "id": "rh-einfach", "name": "Right Hand, Easy", "file": "ode-an-die-freude.rh-einfach.tnt", "stage": 1, "difficulty": 1 },
+        { "id": "rh-original", "name": "Right Hand, Original Rhythm", "file": "ode-an-die-freude.rh-original.tnt", "stage": 2, "difficulty": 2 },
+        { "id": "beidhaendig", "name": "Both Hands (5ths in the Left)", "file": "ode-an-die-freude.beidhaendig.tnt", "stage": 3, "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "happy-birthday",
+      "title": "Happy Birthday",
+      "composer": "Mildred J. Hill",
+      "year": "1893",
+      "license": "public domain (melody “Good Morning to All”, composer † 1916); arrangement by Pianostride",
+      "sourceURL": null,
+      "verification": "unchecked",
+      "variants": [
+        { "id": "rh", "name": "Melody, Right Hand (C Major)", "file": "happy-birthday.rh.tnt", "stage": 2, "difficulty": 2 },
+        { "id": "akkorde", "name": "Melody + Chords (F Major)", "file": "happy-birthday.akkorde.tnt", "stage": 4, "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "haenschen-klein",
+      "title": "Little Hans (Hänschen klein)",
+      "composer": "German folk song",
+      "year": "19th c.",
+      "license": "public domain; arrangement by Pianostride",
+      "sourceURL": null,
+      "verification": "unchecked",
+      "variants": [
+        { "id": "rh", "name": "Right Hand, C Position", "file": "haenschen-klein.rh.tnt", "stage": 1, "difficulty": 1 }
+      ]
+    },
+    {
+      "id": "mary-lamm",
+      "title": "Mary Had a Little Lamb",
+      "composer": "Traditional",
+      "year": "19th c.",
+      "license": "public domain; arrangement by Pianostride",
+      "sourceURL": null,
+      "verification": "unchecked",
+      "variants": [
+        { "id": "rh", "name": "Right Hand, C Position", "file": "mary-lamm.rh.tnt", "stage": 1, "difficulty": 1 }
+      ]
+    },
+    {
+      "id": "hot-cross-buns",
+      "title": "Hot Cross Buns",
+      "composer": "Traditional",
+      "year": "18th c.",
+      "license": "public domain; arrangement by Pianostride",
+      "sourceURL": null,
+      "verification": "unchecked",
+      "variants": [
+        { "id": "schwarz", "name": "On the Black Keys", "file": "hot-cross-buns.schwarz.tnt", "stage": 0, "difficulty": 1 },
+        { "id": "c", "name": "E – D – C", "file": "hot-cross-buns.c.tnt", "stage": 1, "difficulty": 1 }
+      ]
+    },
+    {
+      "id": "alle-meine-entchen",
+      "title": "All My Little Ducklings (Alle meine Entchen)",
+      "composer": "German folk song",
+      "year": "19th c.",
+      "license": "public domain; arrangement by Pianostride",
+      "sourceURL": null,
+      "verification": "unchecked",
+      "variants": [
+        { "id": "rh", "name": "Right Hand, C to A (Position Shift)", "file": "alle-meine-entchen.rh.tnt", "stage": 2, "difficulty": 1 }
+      ]
+    },
+    {
+      "id": "jingle-bells",
+      "title": "Jingle Bells (Chorus)",
+      "composer": "James Lord Pierpont",
+      "year": "1857",
+      "license": "public domain (composer † 1893); arrangement by Pianostride",
+      "sourceURL": null,
+      "verification": "unchecked",
+      "variants": [
+        { "id": "refrain", "name": "Chorus, Right Hand", "file": "jingle-bells.refrain.tnt", "stage": 1, "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "fuer-elise",
+      "title": "Für Elise",
+      "composer": "Ludwig van Beethoven",
+      "year": "1810",
+      "license": "public domain (WoO 59); arrangement by Pianostride",
+      "sourceURL": null,
+      "verification": "unchecked",
+      "variants": [
+        { "id": "thema-rh", "name": "Opening Theme, Right Hand", "file": "fuer-elise.thema-rh.tnt", "stage": 2, "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "menuett-g",
+      "title": "Minuet in G",
+      "composer": "Christian Petzold",
+      "year": "c. 1725",
+      "license": "public domain (BWV Anh. 114); arrangement by Pianostride",
+      "sourceURL": null,
+      "verification": "unchecked",
+      "variants": [
+        { "id": "rh", "name": "Right Hand, Measures 1–16", "file": "menuett-g.rh.tnt", "stage": 5, "difficulty": 4 }
+      ]
+    }
+  ]
+}

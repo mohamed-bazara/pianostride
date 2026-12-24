@@ -1,0 +1,225 @@
+{
+  "version": 1,
+  "stages": [
+    {
+      "id": "s5",
+      "number": 5,
+      "title": "Scales, Inversions, Syncopation",
+      "subtitle": "Months 7–12",
+      "summary": "Thumb under and scales, inversions and seventh chords, syncopation and the Minuet in G – all the way to the opening theme of “Für Elise” with both hands.",
+      "helpLevel": "C",
+      "finalLessonID": "s5.14",
+      "lessons": [
+        {
+          "id": "s5.1",
+          "title": "Thumb Under",
+          "goal": "Your hand glides, the thumb leads",
+          "strands": ["technique"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: Your hand glides, the thumb leads."]
+            }
+          ]
+        },
+        {
+          "id": "s5.2",
+          "title": "C Major Scale",
+          "goal": "You play one octave with the right hand, the left hand and then together",
+          "strands": ["technique", "rhythm"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You play one octave with the right hand, the left hand and then together."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s5.3",
+          "title": "G Major and F Major Scales",
+          "goal": "You play the keys with one sharp or flat",
+          "strands": ["technique", "reading"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You play the keys with one sharp or flat."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s5.4",
+          "title": "A Minor",
+          "goal": "You play natural minor and harmonic minor",
+          "strands": ["technique", "ear"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You play natural minor and harmonic minor."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s5.5",
+          "title": "Inversions",
+          "goal": "You play C – F/C – G/B in close position",
+          "strands": ["harmony"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You play C – F/C – G/B in close position."]
+            }
+          ]
+        },
+        {
+          "id": "s5.6",
+          "title": "Pop Beat with Inversions",
+          "goal": "You play C – G/B – Am – F fluently",
+          "strands": ["harmony", "rhythm"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You play C – G/B – Am – F fluently."]
+            }
+          ]
+        },
+        {
+          "id": "s5.7",
+          "title": "The Seventh Chord G7",
+          "goal": "You play the cadence I–IV–V7–I",
+          "strands": ["harmony", "ear"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You play the cadence I–IV–V7–I."]
+            }
+          ]
+        },
+        {
+          "id": "s5.8",
+          "title": "Syncopation",
+          "goal": "You read and play pop rhythms",
+          "strands": ["rhythm"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You read and play pop rhythms."]
+            }
+          ]
+        },
+        {
+          "id": "s5.9",
+          "title": "Arpeggios",
+          "goal": "You play triads across one octave",
+          "strands": ["technique"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You play triads across one octave."]
+            }
+          ]
+        },
+        {
+          "id": "s5.10",
+          "title": "Letting Notes Ring",
+          "goal": "You use panel sustain as a sound effect and play legato with the fingering alone",
+          "strands": ["technique", "ear"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You use panel sustain as a sound effect and play legato with the fingering alone."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s5.11",
+          "title": "Minuet in G",
+          "goal": "You play your first piano piece with two real voices",
+          "strands": ["reading", "rhythm", "technique", "ear", "harmony", "creative"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You play your first piano piece with two real voices."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s5.12",
+          "title": "Forte and Piano",
+          "goal": "You read and hear dynamics",
+          "strands": ["reading", "ear"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You read and hear dynamics."]
+            }
+          ]
+        },
+        {
+          "id": "s5.13",
+          "title": "Finding Your Reading Level",
+          "goal": "You take the weekly sight-reading check",
+          "strands": ["reading"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You take the weekly sight-reading check."]
+            }
+          ]
+        },
+        {
+          "id": "s5.14",
+          "title": "Stage 5 Finale",
+          "goal": "You play the opening theme of “Für Elise” with both hands",
+          "strands": ["reading", "rhythm", "technique", "ear", "harmony", "creative"],
+          "estimatedMinutes": 10,
+          "isStageFinal": true,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You play the opening theme of “Für Elise” with both hands."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

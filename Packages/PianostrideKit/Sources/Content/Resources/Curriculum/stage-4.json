@@ -1,0 +1,227 @@
+{
+  "version": 1,
+  "stages": [
+    {
+      "id": "s4",
+      "number": 4,
+      "title": "First Chords & Accompaniment",
+      "subtitle": "Months 4–7",
+      "summary": "Playing triads, reading chord symbols and accompanying – from C, F and G through minor chords to the pop progression I–V–vi–IV and “Amazing Grace”.",
+      "helpLevel": "C",
+      "finalLessonID": "s4.14",
+      "lessons": [
+        {
+          "id": "s4.1",
+          "title": "What Is a Chord?",
+          "goal": "You build and play the C major triad",
+          "strands": ["harmony", "technique"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You build and play the C major triad."]
+            }
+          ]
+        },
+        {
+          "id": "s4.2",
+          "title": "C, F, G",
+          "goal": "You switch between the chords I–IV–V",
+          "strands": ["harmony"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You switch between the chords I–IV–V."]
+            }
+          ]
+        },
+        {
+          "id": "s4.3",
+          "title": "Chord Symbols",
+          "goal": "You read “C”, “F” and “G” above the notes",
+          "strands": ["harmony", "reading"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You read “C”, “F” and “G” above the notes."]
+            }
+          ]
+        },
+        {
+          "id": "s4.4",
+          "title": "Major and Minor",
+          "goal": "You play and hear A minor, D minor and E minor",
+          "strands": ["harmony", "ear"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You play and hear A minor, D minor and E minor."]
+            }
+          ]
+        },
+        {
+          "id": "s4.5",
+          "title": "The Pop Progression",
+          "goal": "You play I–V–vi–IV (C–G–Am–F)",
+          "strands": ["harmony"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You play I–V–vi–IV (C–G–Am–F)."]
+            }
+          ]
+        },
+        {
+          "id": "s4.6",
+          "title": "Accompaniment Pattern 1",
+          "goal": "You accompany with block chords and with root + chord",
+          "strands": ["harmony", "rhythm"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You accompany with block chords and with root + chord."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s4.7",
+          "title": "The First Flat: B♭ and F Major",
+          "goal": "You read the key signature of F major and play in F position",
+          "strands": ["reading"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You read the key signature of F major and play in F position."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s4.8",
+          "title": "Melody + Chords",
+          "goal": "You play a lead sheet: melody in the right hand, block chords in the left",
+          "strands": ["harmony", "technique"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You play a lead sheet: melody in the right hand, block chords in the left."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s4.9",
+          "title": "Songs in Minor",
+          "goal": "You play melodies with minor chords",
+          "strands": ["harmony"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You play melodies with minor chords."]
+            }
+          ]
+        },
+        {
+          "id": "s4.10",
+          "title": "Broken Chords",
+          "goal": "Your left hand plays the notes of the chord one after another",
+          "strands": ["harmony", "technique"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: Your left hand plays the notes of the chord one after another."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s4.11",
+          "title": "The Blues",
+          "goal": "You play the 12-bar blues in C and the blues scale",
+          "strands": ["creative", "harmony"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You play the 12-bar blues in C and the blues scale."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s4.12",
+          "title": "Hearing Chord Changes",
+          "goal": "You can tell I–V and I–IV apart by ear",
+          "strands": ["ear"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You can tell I–V and I–IV apart by ear."]
+            }
+          ]
+        },
+        {
+          "id": "s4.13",
+          "title": "Accompaniment Project",
+          "goal": "You accompany a song of your choice along with the original recording",
+          "strands": ["harmony", "creative"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You accompany a song of your choice along with the original recording."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s4.14",
+          "title": "Stage 4 Finale",
+          "goal": "You play “Amazing Grace” with melody and chords and accompany I–V–vi–IV",
+          "strands": ["reading", "rhythm", "technique", "ear", "harmony", "creative"],
+          "estimatedMinutes": 10,
+          "isStageFinal": true,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You play “Amazing Grace” with melody and chords and accompany I–V–vi–IV."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

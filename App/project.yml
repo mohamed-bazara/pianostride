@@ -1,0 +1,105 @@
+# XcodeGen project definition for the app "Pianostride".
+#
+# Why XcodeGen? The .xcodeproj file is generated (`xcodegen generate`) and not checked in.
+# That keeps the project readable, diffable and free of pbxproj conflicts.
+# All logic lives in the local package ../Packages/PianostrideKit (testable with `swift test`).
+#
+# Signing: Xcode does NOT sign (CODE_SIGNING_ALLOWED = NO). The script tools/build-app.sh signs
+# afterwards with a stable local identity, so that the microphone permission (TCC) survives a
+# rebuild (see docs/DECISIONS.md E24).
+#
+# The app used to be called "Tastenweg". The bundle ID, the data folder and the backup folder keep
+# that name on purpose: otherwise existing progress and permissions would be lost.
+name: Pianostride
+options:
+  bundleIdPrefix: de.tastenweg
+  deploymentTarget:
+    macOS: "26.0"
+  createIntermediateGroups: true
+  developmentLanguage: en
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGNING_ALLOWED: NO
+    CODE_SIGNING_REQUIRED: NO
+    ENABLE_HARDENED_RUNTIME: NO
+    DEAD_CODE_STRIPPING: YES
+packages:
+  PianostrideKit:
+    path: ../Packages/PianostrideKit
+  # OMR (image of sheet music → score) – MIT, pinned to a reviewed commit (see docs/PROTOTYPE-OMR.md).
+  SwiftSheetMusic:
+    url: https://github.com/jiyimeta/swift-sheet-music.git
+    revision: f3270789e001b1c8081906f2bbe6dcf900c06575
+targets:
+  Pianostride:
+    type: application
+    platform: macOS
+    sources:
+      - path: Pianostride
+    dependencies:
+      - package: PianostrideKit
+        product: MusicCore
+      - package: PianostrideKit
+        product: MusicIO
+      - package: PianostrideKit
+        product: Notation
+      - package: PianostrideKit
+        product: SoundEngine
+      - package: PianostrideKit
+        product: Recognition
+      - package: PianostrideKit
+        product: Learning
+      - package: PianostrideKit
+        product: Persistence
+      - package: PianostrideKit
+        product: Content
+      - package: PianostrideKit
+        product: Practice
+      - package: SwiftSheetMusic
+        product: SheetMusicPDF
+      - package: SwiftSheetMusic
+        product: SheetMusicOMRModel
+      - package: SwiftSheetMusic
+        product: SheetMusicCore
+      - package: SwiftSheetMusic
+        product: SheetMusicMIDI
+    entitlements:
+      path: Pianostride/Support/Pianostride.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.device.microphone: true
+        com.apple.security.device.audio-input: true
+        com.apple.security.files.user-selected.read-write: true
+        # Daily backup (DailyBackup): only this one folder in "Documents", so that Time Machine includes
+        # it. The app is only signed locally, so a temporary exception is fine.
+        com.apple.security.temporary-exception.files.home-relative-path.read-write:
+          - /Documents/.Tastenweg.nosync/
+        # Deliberately NO com.apple.security.network.client/server: the app can't send anything.
+    info:
+      path: Pianostride/Support/Info.plist
+      properties:
+        CFBundleDisplayName: Pianostride
+        CFBundleName: Pianostride
+        LSApplicationCategoryType: public.app-category.music
+        NSMicrophoneUsageDescription: "Pianostride listens through the microphone (or the audio input) to hear which keys you play on your keyboard. The notes are analyzed only on this Mac and are never sent anywhere."
+        NSDocumentsFolderUsageDescription: "Once a day Pianostride saves a backup of your progress in the hidden folder “.Tastenweg.nosync” in “Documents”, so that Time Machine includes it. Pianostride doesn't read any other files in “Documents”."
+        NSHumanReadableCopyright: "© 2026 Mohamed Bazara. Piano sound: Salamander Grand Piano by Alexander Holm (CC BY 3.0), shortened. Music font: Bravura (SIL OFL 1.1). Note recognition: Basic Pitch (Spotify, Apache-2.0)."
+        LSMinimumSystemVersion: "26.0"
+        CFBundleDocumentTypes:
+          - CFBundleTypeName: MusicXML
+            CFBundleTypeRole: Viewer
+            LSItemContentTypes: [com.recordare.musicxml, com.recordare.musicxml.uncompressed, public.xml]
+          - CFBundleTypeName: MIDI
+            CFBundleTypeRole: Viewer
+            LSItemContentTypes: [public.midi-audio]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: de.tastenweg.app
+        PRODUCT_NAME: Pianostride
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        COMBINE_HIDPI_IMAGES: YES
+        SWIFT_STRICT_CONCURRENCY: complete

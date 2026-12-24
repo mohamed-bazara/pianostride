@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "note": "Order of the stage files. Each file is a valid learning path of its own (version + stages) with exactly one stage; ContentLibrary joins them in this order.",
+  "files": [
+    "stage-0.json",
+    "stage-1.json",
+    "stage-2.json",
+    "stage-3.json",
+    "stage-4.json",
+    "stage-5.json",
+    "stage-6.json",
+    "stage-7.json",
+    "stage-8.json"
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "stages": [
+    {
+      "id": "s3",
+      "number": 3,
+      "title": "Left Hand & Grand Staff",
+      "subtitle": "Months 2–4",
+      "summary": "The bass clef joins in, the left hand learns the C position, and both hands come together on the grand staff – all the way to “When the Saints Go Marching In”.",
+      "helpLevel": "B",
+      "finalLessonID": "s3.12",
+      "lessons": [
+        {
+          "id": "s3.1",
+          "title": "The Bass Clef",
+          "goal": "You can read the landmark notes bass F on the 4th line and bass C",
+          "strands": ["reading"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You can read the landmark notes bass F on the 4th line and bass C."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s3.2",
+          "title": "Left Hand in C Position",
+          "goal": "You play C3–G3 with 5-4-3-2-1",
+          "strands": ["technique", "reading"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You play C3–G3 with 5-4-3-2-1."]
+            }
+          ]
+        },
+        {
+          "id": "s3.3",
+          "title": "Grand Staff",
+          "goal": "You understand both staves and the brace that connects them",
+          "strands": ["reading"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You understand both staves and the brace that connects them."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s3.4",
+          "title": "Alternating Hands",
+          "goal": "You play call and response between right and left hand",
+          "strands": ["technique"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You play call and response between right and left hand."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s3.5",
+          "title": "Held Notes in the Left Hand",
+          "goal": "You play your first notes with both hands at once",
+          "strands": ["technique", "rhythm"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You play your first notes with both hands at once."]
+            }
+          ]
+        },
+        {
+          "id": "s3.6",
+          "title": "5ths in the Left Hand",
+          "goal": "You accompany with the 5th C + G as a drone",
+          "strands": ["harmony", "technique"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You accompany with the 5th C + G as a drone."]
+            }
+          ]
+        },
+        {
+          "id": "s3.7",
+          "title": "Parallel and Contrary Motion",
+          "goal": "You move both hands at the same time",
+          "strands": ["technique"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You move both hands at the same time."]
+            }
+          ]
+        },
+        {
+          "id": "s3.8",
+          "title": "G Position in the Left Hand",
+          "goal": "You change position with the left hand",
+          "strands": ["harmony"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You change position with the left hand."]
+            }
+          ]
+        },
+        {
+          "id": "s3.9",
+          "title": "Eighth Notes in Both Hands",
+          "goal": "You coordinate both hands to the beat",
+          "strands": ["rhythm"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You coordinate both hands to the beat."]
+            }
+          ]
+        },
+        {
+          "id": "s3.10",
+          "title": "Hearing the Tonic",
+          "goal": "You can find the tonic of a melody",
+          "strands": ["ear", "harmony"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You can find the tonic of a melody."]
+            }
+          ]
+        },
+        {
+          "id": "s3.11",
+          "title": "Sight-Reading with Both Hands",
+          "goal": "You read unfamiliar mini pieces for two hands",
+          "strands": ["reading"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You read unfamiliar mini pieces for two hands."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s3.12",
+          "title": "Stage 3 Finale",
+          "goal": "You play “When the Saints Go Marching In” with both hands and pass the reading check on the grand staff",
+          "strands": ["reading", "rhythm", "technique", "ear", "harmony", "creative"],
+          "estimatedMinutes": 10,
+          "isStageFinal": true,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You play “When the Saints Go Marching In” with both hands and pass the reading check on the grand staff."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

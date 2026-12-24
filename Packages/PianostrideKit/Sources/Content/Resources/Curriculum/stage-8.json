@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "stages": [
+    {
+      "id": "s8",
+      "number": 8,
+      "title": "Advanced",
+      "subtitle": "from year 2",
+      "summary": "Open repertoire: the complete “Für Elise”, “The Entertainer” and the galop close to the original, more public-domain literature and projects of your own.",
+      "helpLevel": "D",
+      "finalLessonID": "s8.8",
+      "lessons": [
+        {
+          "id": "s8.1",
+          "title": "Für Elise, Complete",
+          "goal": "You play all of “Für Elise” (WoO 59), arranged for 61 keys",
+          "strands": ["technique", "reading"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You play all of “Für Elise” (WoO 59), arranged for 61 keys."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s8.2",
+          "title": "The Entertainer, Close to the Original",
+          "goal": "You play Joplin's rag with full ragtime bass",
+          "strands": ["technique", "harmony"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You play Joplin's rag with full ragtime bass."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s8.3",
+          "title": "William Tell – Galop",
+          "goal": "You play the galop in a piano arrangement",
+          "strands": ["technique", "rhythm"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You play the galop in a piano arrangement."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s8.4",
+          "title": "Public-Domain Literature",
+          "goal": "You play Burgmüller op. 100, Clementi's sonatinas op. 36 and easy Bach preludes",
+          "strands": ["reading", "technique"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You play Burgmüller op. 100, Clementi's sonatinas op. 36 and easy Bach preludes."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s8.5",
+          "title": "Your Own Projects",
+          "goal": "You practice imported, legally obtained sheet music with every practice feature",
+          "strands": ["creative", "reading"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You practice imported, legally obtained sheet music with every practice feature."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s8.6",
+          "title": "ii–V–I and Jazz Voicings",
+          "goal": "You play jazz chord progressions and improvise over progressions of your own",
+          "strands": ["harmony", "creative"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You play jazz chord progressions and improvise over progressions of your own."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s8.7",
+          "title": "Weekly Sight-Reading Check",
+          "goal": "You maintain your reading level with the weekly check",
+          "strands": ["reading"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You maintain your reading level with the weekly check."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s8.8",
+          "title": "Stage 8 Finale",
+          "goal": "You perform “Für Elise”, “The Entertainer” or the galop close to the original",
+          "strands": ["reading", "rhythm", "technique", "ear", "harmony", "creative"],
+          "estimatedMinutes": 10,
+          "isStageFinal": true,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You perform “Für Elise”, “The Entertainer” or the galop close to the original."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

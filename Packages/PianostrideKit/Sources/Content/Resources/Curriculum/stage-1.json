@@ -1,0 +1,644 @@
+{
+  "version": 1,
+  "stages": [
+    {
+      "id": "s1",
+      "number": 1,
+      "title": "Right Hand: C Position and First Notes",
+      "subtitle": "Month 1",
+      "summary": "The right hand in C position: reading notes from middle C to G, counting quarter notes, half notes and rests – all the way to “Ode to Joy”.",
+      "helpLevel": "A",
+      "finalLessonID": "s1.10",
+      "lessons": [
+        {
+          "id": "s1.1",
+          "title": "Staff and Treble Clef",
+          "goal": "You know lines, spaces and the treble clef, and you can read middle C on its ledger line.",
+          "strands": ["reading"],
+          "estimatedMinutes": 10,
+          "introducesCards": ["note:treble:C4"],
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Five Lines",
+              "paragraphs": [
+                "Notes are written on five lines, the staff, counted from bottom to top. A note sits either on a line – the line runs right through the notehead – or in a space, the gap between two lines.",
+                "The higher a note is on the staff, the higher it sounds and the further right its key is."
+              ],
+              "animation": "staff-lines"
+            },
+            {
+              "type": "explain",
+              "title": "The Treble Clef",
+              "paragraphs": [
+                "Every line of music starts with a clef. The treble clef belongs to the right hand; its spiral curls around the second line from the bottom.",
+                "Only the clef determines which line belongs to which key – without it, notes would just be dots."
+              ],
+              "animation": "treble-clef"
+            },
+            {
+              "type": "explain",
+              "title": "Middle C",
+              "paragraphs": [
+                "Middle C no longer fits on the five lines. It gets a short line of its own below them, a ledger line – the notehead sits right on it.",
+                "On the keyboard it is the key you already know: middle C (C4) – your keyboard calls it C3."
+              ],
+              "animation": "ledger-lines",
+              "snippetTNT": "time: 4/4\nRH: C4w |."
+            },
+            {
+              "type": "game",
+              "game": "noteFlash",
+              "parameters": {"clef": "treble", "range": ["C4", "C4"], "mode": "zen", "submode": "single"},
+              "title": "Note Flash: Middle C",
+              "required": true
+            },
+            {
+              "type": "play",
+              "title": "Note → Key",
+              "scoreRef": {
+                "tnt": "title: Reading Middle C\ntime: 4/4\ntempo: 60\nRH: C4w:1 | C4h:1 C4h | C4q:1 C4q C4h | C4w:1 |."
+              },
+              "mode": "wait",
+              "hands": "right"
+            },
+            {
+              "type": "quiz",
+              "question": "Where is middle C written?",
+              "answers": [
+                "On a ledger line below the staff",
+                "On the lowest of the five lines",
+                "In the top space"
+              ],
+              "correctIndex": 0
+            }
+          ]
+        },
+        {
+          "id": "s1.2",
+          "title": "C – D – E",
+          "goal": "You can read C, D and E and play them with fingers 1, 2 and 3.",
+          "strands": ["reading", "technique"],
+          "estimatedMinutes": 10,
+          "introducesCards": ["note:treble:D4", "note:treble:E4"],
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Going Up in Steps",
+              "paragraphs": [
+                "From middle C you go up in steps: D hangs directly below the bottom line, E sits on the bottom line. Line – space – line: that is what a step looks like.",
+                "Your fingers stay on their keys: thumb on C, finger 2 on D, finger 3 on E."
+              ],
+              "animation": "steps-and-skips",
+              "snippetTNT": "time: 4/4\nRH: C4q:1 D4q:2 E4h:3 |."
+            },
+            {
+              "type": "game",
+              "game": "noteFlash",
+              "parameters": {"clef": "treble", "range": ["C4", "E4"], "mode": "zen"},
+              "title": "Note Flash: C, D, E",
+              "required": true
+            },
+            {
+              "type": "play",
+              "title": "Up and Down",
+              "scoreRef": {
+                "tnt": "title: C – D – E\ntime: 4/4\ntempo: 66\nRH: C4q:1 D4q:2 E4h:3 | E4q:3 D4q:2 C4h:1 | C4q:1 D4q:2 E4q:3 D4q:2 | C4w:1 |."
+              },
+              "mode": "wait",
+              "hands": "right"
+            },
+            {
+              "type": "play",
+              "title": "Mini Melody",
+              "scoreRef": {
+                "tnt": "title: Mini Melody C – D – E\ntime: 4/4\ntempo: 66\nRH: E4q:3 E4q D4q:2 D4q | C4q:1 D4q:2 E4h:3 | D4q:2 E4q:3 D4q:2 C4q:1 | D4h:2 C4h:1 |."
+              },
+              "mode": "wait",
+              "hands": "right"
+            },
+            {
+              "type": "game",
+              "game": "noteFlash",
+              "parameters": {"clef": "treble", "range": ["C4", "E4"], "submode": "pattern", "mode": "zen"},
+              "title": "Note Flash: New Mini Melodies",
+              "required": false
+            },
+            {
+              "type": "listen",
+              "title": "Hot Cross Buns – Listen",
+              "scoreRef": {"piece": "hot-cross-buns", "variant": "c"}
+            },
+            {
+              "type": "play",
+              "title": "Hot Cross Buns",
+              "scoreRef": {"piece": "hot-cross-buns", "variant": "c"},
+              "mode": "wait",
+              "hands": "right"
+            }
+          ]
+        },
+        {
+          "id": "s1.3",
+          "title": "Quarter Notes and Half Notes",
+          "goal": "You can count quarter notes and half notes in 4/4 time and play them in tempo.",
+          "strands": ["rhythm", "reading"],
+          "estimatedMinutes": 10,
+          "introducesCards": [
+            "rhythm:quarter",
+            "rhythm:half",
+            {"id": "term:vier-viertel-takt", "label": "4/4 Time and Bar Line"}
+          ],
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Quarter Notes and Half Notes",
+              "paragraphs": [
+                "A quarter note has a filled notehead with a stem and lasts one beat. A half note has a hollow notehead with a stem and lasts two beats.",
+                "The height of a note shows which key you play; its shape shows how long you hold it."
+              ],
+              "animation": "note-values",
+              "snippetTNT": "time: 4/4\nRH: C4q C4q C4h | C4h C4h |."
+            },
+            {
+              "type": "explain",
+              "title": "4/4 Time",
+              "paragraphs": [
+                "The numbers 4/4 at the beginning are the time signature: every measure has four beats, each as long as a quarter note. Vertical lines, the bar lines, separate the measures.",
+                "Count along while you play: “1 2 3 4 | 1 2 3 4”. The one of each measure is your anchor."
+              ],
+              "animation": "beat-pulse"
+            },
+            {
+              "type": "rhythm",
+              "title": "Reading Rhythm",
+              "mode": "read",
+              "count": 2,
+              "patternTNT": "time: 4/4\ntempo: 60\nRH: C4q C4q C4h | C4h C4q C4q | C4q C4q C4q C4q | C4h C4h |."
+            },
+            {
+              "type": "rhythm",
+              "title": "Playing Back Rhythm",
+              "mode": "listenAndRepeat",
+              "count": 2,
+              "patternTNT": "time: 4/4\ntempo: 60\nRH: C4q C4q C4h | C4h C4h | C4q C4q C4q C4q | C4h C4q C4q |."
+            },
+            {
+              "type": "play",
+              "title": "In Tempo on C, D, E",
+              "scoreRef": {
+                "tnt": "title: Quarter Notes and Half Notes\ntime: 4/4\ntempo: 60\nRH: C4q:1 D4q:2 E4h:3 | E4q:3 D4q:2 C4h:1 | D4q:2 D4q E4q:3 E4q | D4h:2 C4h:1 |."
+              },
+              "mode": "tempo",
+              "hands": "right",
+              "tempoPercent": 100,
+              "targetTempoPercent": 100
+            },
+            {
+              "type": "play",
+              "title": "Hot Cross Buns in Tempo",
+              "scoreRef": {"piece": "hot-cross-buns", "variant": "c"},
+              "mode": "tempo",
+              "hands": "right",
+              "tempoPercent": 75,
+              "targetTempoPercent": 100
+            }
+          ]
+        },
+        {
+          "id": "s1.4",
+          "title": "F and G: C Position",
+          "goal": "You can play the whole C position; treble G is your second landmark note.",
+          "strands": ["reading", "technique"],
+          "estimatedMinutes": 12,
+          "introducesCards": ["note:treble:F4", "note:treble:G4"],
+          "steps": [
+            {
+              "type": "explain",
+              "title": "C Position",
+              "paragraphs": [
+                "With F and G, all five notes lie under your five fingers: C D E F G. This is the C position – thumb on middle C, little finger on G.",
+                "F sits in the first space, G on the second line – exactly where the treble clef curls around. This treble G is your second landmark note, a fixed reference point like middle C: from it you can find other notes just as quickly."
+              ],
+              "animation": "c-position",
+              "snippetTNT": "time: 4/4\nRH: C4q:1 D4q:2 E4q:3 F4q:4 | G4w:5 |."
+            },
+            {
+              "type": "game",
+              "game": "noteFlash",
+              "parameters": {"clef": "treble", "preset": "cPosition", "mode": "seconds60"},
+              "title": "Note Flash: C Position",
+              "required": true
+            },
+            {
+              "type": "play",
+              "title": "Five Notes Up and Down",
+              "scoreRef": {
+                "tnt": "title: C Position\ntime: 4/4\ntempo: 66\nRH: C4q:1 D4q:2 E4q:3 F4q:4 | G4h:5 G4h | G4q:5 F4q:4 E4q:3 D4q:2 | C4w:1 |."
+              },
+              "mode": "wait",
+              "hands": "right"
+            },
+            {
+              "type": "play",
+              "title": "Melody in C Position",
+              "scoreRef": {
+                "tnt": "title: Melody in C Position\ntime: 4/4\ntempo: 72\nRH: C4q:1 E4q:3 G4h:5 | F4q:4 E4q:3 D4q:2 C4q:1 | D4q:2 F4q:4 E4q:3 D4q:2 | C4w:1 |."
+              },
+              "mode": "tempo",
+              "hands": "right",
+              "tempoPercent": 85,
+              "targetTempoPercent": 100
+            },
+            {
+              "type": "listen",
+              "title": "Mary Had a Little Lamb – Listen",
+              "scoreRef": {"piece": "mary-lamm", "variant": "rh"}
+            },
+            {
+              "type": "play",
+              "title": "Mary Had a Little Lamb",
+              "scoreRef": {"piece": "mary-lamm", "variant": "rh"},
+              "mode": "wait",
+              "hands": "right"
+            },
+            {
+              "type": "play",
+              "title": "Mary Had a Little Lamb in Tempo",
+              "scoreRef": {"piece": "mary-lamm", "variant": "rh"},
+              "mode": "tempo",
+              "hands": "right",
+              "tempoPercent": 65,
+              "targetTempoPercent": 85
+            }
+          ]
+        },
+        {
+          "id": "s1.5",
+          "title": "Whole Note and Quarter Rest",
+          "goal": "You count through rests and hold whole notes for their full length.",
+          "strands": ["rhythm"],
+          "estimatedMinutes": 10,
+          "introducesCards": [
+            "rhythm:whole",
+            {"id": "term:viertelpause", "label": "Quarter Rest"}
+          ],
+          "steps": [
+            {
+              "type": "explain",
+              "title": "The Whole Note",
+              "paragraphs": [
+                "The whole note has a hollow notehead without a stem and lasts four beats – an entire measure in 4/4 time. Hold it, count along and only continue on the next one."
+              ],
+              "animation": "note-values",
+              "snippetTNT": "time: 4/4\nRH: C4w | C4h C4h |."
+            },
+            {
+              "type": "explain",
+              "title": "Rests Are Music",
+              "paragraphs": [
+                "Rests are not gaps but counted silence. The quarter rest looks like a small lightning bolt and lasts exactly one beat.",
+                "Lift your fingers slightly during rests, but keep counting. If you count through the rests, you come back in on time."
+              ],
+              "animation": "rests",
+              "snippetTNT": "time: 4/4\nRH: C4q rq C4q rq | C4h rq C4q |."
+            },
+            {
+              "type": "rhythm",
+              "title": "Reading Rests",
+              "mode": "read",
+              "count": 2,
+              "patternTNT": "time: 4/4\ntempo: 60\nRH: C4q C4q rq C4q | C4w | C4q rq C4q rq | C4h C4h |."
+            },
+            {
+              "type": "rhythm",
+              "title": "Playing Back Rests",
+              "mode": "listenAndRepeat",
+              "count": 4,
+              "generatorLevel": 1
+            },
+            {
+              "type": "play",
+              "title": "Melody with Rests",
+              "scoreRef": {
+                "tnt": "title: Melody with Rests\ntime: 4/4\ntempo: 72\nRH: C4q:1 D4q:2 E4q:3 rq | E4q:3 F4q:4 G4q:5 rq | G4q:5 F4q:4 E4q:3 D4q:2 | C4w:1 |."
+              },
+              "mode": "tempo",
+              "hands": "right",
+              "tempoPercent": 85,
+              "targetTempoPercent": 100
+            },
+            {
+              "type": "play",
+              "title": "Long Notes, Short Rests",
+              "scoreRef": {
+                "tnt": "title: Long Notes, Short Rests\ntime: 4/4\ntempo: 72\nRH: E4h:3 rq E4q:3 | D4h:2 rq D4q:2 | C4q:1 E4q:3 G4q:5 rq | C4w:1 |."
+              },
+              "mode": "tempo",
+              "hands": "right",
+              "tempoPercent": 85,
+              "targetTempoPercent": 100
+            }
+          ]
+        },
+        {
+          "id": "s1.6",
+          "title": "Steps and Skips",
+          "goal": "You recognize 2nds and 3rds in the notation.",
+          "strands": ["reading", "ear"],
+          "estimatedMinutes": 12,
+          "introducesCards": [
+            {"id": "term:sekunde", "label": "2nd: Line → Space"},
+            {"id": "term:terz", "label": "3rd: Line → Line"}
+          ],
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Line → Line = 3rd",
+              "paragraphs": [
+                "You can see the distance in the notation without naming the notes: from a line to the next space is a step, a 2nd (second). From a line to the next line is a skip over one key, a 3rd (third).",
+                "The same goes from space to space. Look for these shapes when you read instead of spelling out note by note – it is faster and more reliable."
+              ],
+              "animation": "steps-and-skips",
+              "snippetTNT": "time: 4/4\nRH: C4h E4h | D4h F4h | E4h G4h | C4w |."
+            },
+            {
+              "type": "game",
+              "game": "noteFlash",
+              "parameters": {"clef": "treble", "preset": "cPosition", "submode": "interval", "mode": "zen"},
+              "title": "Note Flash: Step or Skip?",
+              "required": true
+            },
+            {
+              "type": "play",
+              "title": "Steps and Skips",
+              "scoreRef": {
+                "tnt": "title: Steps and Skips\ntime: 4/4\ntempo: 72\nRH: C4q:1 E4q:3 D4q:2 F4q:4 | E4q:3 G4q:5 F4q:4 D4q:2 | E4q:3 C4q:1 D4q:2 E4q:3 | C4w:1 |."
+              },
+              "mode": "wait",
+              "hands": "right",
+              "helpLevel": "B"
+            },
+            {
+              "type": "listen",
+              "title": "Little Hans – Listen",
+              "scoreRef": {"piece": "haenschen-klein", "variant": "rh"}
+            },
+            {
+              "type": "play",
+              "title": "Little Hans (Hänschen klein)",
+              "scoreRef": {"piece": "haenschen-klein", "variant": "rh"},
+              "mode": "wait",
+              "hands": "right",
+              "helpLevel": "B"
+            },
+            {
+              "type": "play",
+              "title": "Little Hans in Tempo",
+              "scoreRef": {"piece": "haenschen-klein", "variant": "rh"},
+              "mode": "tempo",
+              "hands": "right",
+              "tempoPercent": 65,
+              "targetTempoPercent": 85,
+              "helpLevel": "B"
+            },
+            {
+              "type": "quiz",
+              "question": "One note sits on a line, the next one on the line above. Which distance is that?",
+              "answers": ["2nd – a step", "3rd – a skip over one key", "5th"],
+              "correctIndex": 1
+            }
+          ]
+        },
+        {
+          "id": "s1.7",
+          "title": "Legato and Staccato",
+          "goal": "You play legato (connected) and staccato (short) in C position.",
+          "strands": ["technique"],
+          "estimatedMinutes": 10,
+          "introducesCards": [
+            {"id": "term:legato", "label": "Legato – Connected"},
+            {"id": "term:staccato", "label": "Staccato – Short"}
+          ],
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Legato or Staccato",
+              "paragraphs": [
+                "Legato means connected: the next finger presses its key exactly when the previous one lets go. The notes flow into each other without a gap.",
+                "Staccato means short: you release each key right after striking it, like a ball bouncing off the floor. The beat stays the same length, only the note gets shorter.",
+                "Your keyboard ends the note as soon as you let go. That is why Pianostride shows you how long you held each key – this is still an experimental feature."
+              ],
+              "animation": "legato-staccato"
+            },
+            {
+              "type": "play",
+              "title": "Legato in C Position",
+              "scoreRef": {
+                "tnt": "title: Legato\ntime: 4/4\ntempo: 66\nRH: C4q:1 D4q:2 E4q:3 F4q:4 | G4q:5 F4q:4 E4q:3 D4q:2 | C4q:1 E4q:3 D4q:2 F4q:4 | E4q:3 D4q:2 C4h:1 |."
+              },
+              "mode": "tempo",
+              "hands": "right",
+              "tempoPercent": 85,
+              "targetTempoPercent": 100,
+              "helpLevel": "B"
+            },
+            {
+              "type": "play",
+              "title": "Staccato: Like a Bouncing Ball",
+              "scoreRef": {
+                "tnt": "title: Staccato\ntime: 4/4\ntempo: 66\nRH: C4q:1 C4q D4q:2 D4q | E4q:3 E4q F4q:4 F4q | G4q:5 F4q:4 E4q:3 D4q:2 | C4h:1 rh |."
+              },
+              "mode": "tempo",
+              "hands": "right",
+              "tempoPercent": 85,
+              "targetTempoPercent": 100,
+              "helpLevel": "B"
+            },
+            {
+              "type": "play",
+              "title": "First Legato, Then Staccato",
+              "scoreRef": {
+                "tnt": "title: Legato and Staccato\ntime: 4/4\ntempo: 66\nRH: C4q:1 D4q:2 E4q:3 F4q:4 | G4h:5 rh | G4q:5 G4q F4q:4 F4q | E4q:3 E4q D4q:2 D4q | C4w:1 |."
+              },
+              "mode": "tempo",
+              "hands": "right",
+              "tempoPercent": 85,
+              "targetTempoPercent": 100,
+              "helpLevel": "B"
+            }
+          ]
+        },
+        {
+          "id": "s1.8",
+          "title": "Do-Re-Mi",
+          "goal": "You hear short melodies in C position and play them back.",
+          "strands": ["ear"],
+          "estimatedMinutes": 10,
+          "introducesCards": [
+            {"id": "term:solmisation", "label": "Do – Re – Mi"}
+          ],
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Do, Re, Mi",
+              "paragraphs": [
+                "Singers give the notes syllables: do, re, mi, fa, so. In C position they match C, D, E, F and G exactly. Singing along connects ear, voice and fingers.",
+                "Singing is optional, humming quietly is enough. Only the order matters: listen first, then play."
+              ],
+              "animation": "solfege"
+            },
+            {
+              "type": "ear",
+              "kind": "echoNoteWithReference",
+              "level": 1,
+              "count": 5,
+              "title": "Play Back a Note"
+            },
+            {
+              "type": "ear",
+              "kind": "echoMelody",
+              "level": 1,
+              "count": 5,
+              "title": "Echo: Two Notes"
+            },
+            {
+              "type": "ear",
+              "kind": "echoMelody",
+              "level": 2,
+              "count": 5,
+              "title": "Echo: Three Notes"
+            },
+            {
+              "type": "ear",
+              "kind": "echoMelody",
+              "level": 3,
+              "count": 5,
+              "title": "Bonus: Echo with Four Notes",
+              "required": false
+            },
+            {
+              "type": "play",
+              "title": "Do – Re – Mi to Sing Along",
+              "scoreRef": {
+                "tnt": "title: Do – Re – Mi\ntime: 4/4\ntempo: 72\nRH: C4q:1 D4q:2 E4h:3 | E4q:3 F4q:4 G4h:5 | G4q:5 F4q:4 E4q:3 D4q:2 | C4w:1 |."
+              },
+              "mode": "wait",
+              "hands": "right",
+              "helpLevel": "B",
+              "required": false
+            }
+          ]
+        },
+        {
+          "id": "s1.9",
+          "title": "Ode to Joy",
+          "goal": "You play your first real piece.",
+          "strands": ["reading", "rhythm", "technique", "ear", "harmony", "creative"],
+          "estimatedMinutes": 15,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Your First Real Piece",
+              "paragraphs": [
+                "Ludwig van Beethoven wrote this melody in 1824 for his 9th Symphony. It lies entirely in C position – you already know everything you need.",
+                "The melody consists of four sections of two measures each. You practice them in pairs – first measures 1–4, then 5–8 – each starting slowly and then faster. Finally you perform the whole piece from start to end."
+              ]
+            },
+            {
+              "type": "listen",
+              "title": "Ode to Joy – Listen",
+              "scoreRef": {"piece": "ode-an-die-freude", "variant": "rh-einfach"}
+            },
+            {
+              "type": "play",
+              "title": "Sections 1 and 2 (Measures 1–4)",
+              "scoreRef": {"piece": "ode-an-die-freude", "variant": "rh-einfach"},
+              "mode": "guided",
+              "hands": "right",
+              "tempoPercent": 60,
+              "targetTempoPercent": 100,
+              "measures": [1, 4],
+              "helpLevel": "B"
+            },
+            {
+              "type": "play",
+              "title": "Sections 3 and 4 (Measures 5–8)",
+              "scoreRef": {"piece": "ode-an-die-freude", "variant": "rh-einfach"},
+              "mode": "guided",
+              "hands": "right",
+              "tempoPercent": 60,
+              "targetTempoPercent": 100,
+              "measures": [5, 8],
+              "helpLevel": "B"
+            },
+            {
+              "type": "play",
+              "title": "Performance",
+              "scoreRef": {"piece": "ode-an-die-freude", "variant": "rh-einfach"},
+              "mode": "runThrough",
+              "hands": "right",
+              "tempoPercent": 80,
+              "targetTempoPercent": 80,
+              "helpLevel": "B"
+            },
+            {
+              "type": "play",
+              "title": "Bonus: Jingle Bells",
+              "scoreRef": {"piece": "jingle-bells", "variant": "refrain"},
+              "mode": "wait",
+              "hands": "right",
+              "helpLevel": "B",
+              "required": false
+            }
+          ]
+        },
+        {
+          "id": "s1.10",
+          "title": "Stage 1 Finale",
+          "goal": "You play “Ode to Joy” at the target tempo and read unfamiliar measures in C position.",
+          "strands": ["reading", "rhythm", "technique", "ear", "harmony", "creative"],
+          "estimatedMinutes": 15,
+          "isStageFinal": true,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Stage 1 Finale",
+              "paragraphs": [
+                "Now show what you learned in stage 1: “Ode to Joy” in tempo, finally at the target tempo of 92 beats per minute, and a short reading check with four measures you have never seen before.",
+                "For the reading check: take a quick look, then play through without stopping. A wrong note is no reason to stop."
+              ]
+            },
+            {
+              "type": "play",
+              "title": "Ode to Joy in Tempo",
+              "scoreRef": {"piece": "ode-an-die-freude", "variant": "rh-einfach"},
+              "mode": "tempo",
+              "hands": "right",
+              "tempoPercent": 80,
+              "targetTempoPercent": 100,
+              "helpLevel": "C"
+            },
+            {
+              "type": "play",
+              "title": "Run-Through at Target Tempo",
+              "scoreRef": {"piece": "ode-an-die-freude", "variant": "rh-einfach"},
+              "mode": "runThrough",
+              "hands": "right",
+              "tempoPercent": 100,
+              "targetTempoPercent": 100,
+              "helpLevel": "C"
+            },
+            {
+              "type": "game",
+              "game": "readingCheck",
+              "parameters": {"level": 2, "bars": 4, "hands": "right"},
+              "title": "Reading Check: C Position",
+              "required": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "version": 1,
+  "stages": [
+    {
+      "id": "s0",
+      "number": 0,
+      "title": "Getting Started",
+      "subtitle": "Weeks 1–2",
+      "summary": "Set up your keyboard, find the keys, get to know your fingers and play to the beat – including your first own notes on the black keys.",
+      "helpLevel": "A",
+      "finalLessonID": "s0.8",
+      "lessons": [
+        {
+          "id": "s0.1",
+          "title": "Welcome to the Keyboard",
+          "goal": "Your keyboard is set up and the app can hear you.",
+          "strands": ["technique"],
+          "estimatedMinutes": 12,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Sitting Well",
+              "paragraphs": [
+                "Sit on the front half of the chair with your feet flat on the floor. The keys should be about level with your elbows, your forearms roughly horizontal.",
+                "Move close enough that your elbows are slightly in front of your body and your shoulders stay relaxed. If something pulls or presses, change your posture instead of pushing through."
+              ],
+              "animation": "sitting-posture"
+            },
+            {"type": "setup", "cardID": "keyboard-setup", "title": "Keyboard Assistant"},
+            {
+              "type": "explain",
+              "title": "How Pianostride Hears You",
+              "paragraphs": [
+                "Pianostride listens through your Mac's microphone, and none of it ever leaves your Mac. As soon as a note is recognized, “Heard” lights up.",
+                "The key in the middle is called middle C. The app calls it C4 – your keyboard calls it C3. It is the same key; Yamaha just counts the octaves differently."
+              ]
+            },
+            {
+              "type": "findKeys",
+              "title": "Your First Note",
+              "instruction": "Press the key that lights up on the screen – middle C. As soon as the app hears it, “Heard” appears.",
+              "targets": ["C4"]
+            },
+            {
+              "type": "findKeys",
+              "title": "Far Left, Far Right, Middle",
+              "instruction": "Play the lowest key on the far left, then the highest on the far right, and finally middle C again.",
+              "targets": ["C2", "C7", "C4"]
+            }
+          ]
+        },
+        {
+          "id": "s0.2",
+          "title": "Black Keys in Groups",
+          "goal": "You can reliably find the groups of two and three.",
+          "strands": ["reading", "technique"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "The Map of the Keyboard",
+              "paragraphs": [
+                "The black keys come in groups: two and three, alternating. This pattern is your map – it lets you recognize any key without counting.",
+                "Your keyboard has 61 keys. The pattern of a group of two and a group of three repeats five times, with one extra white key on the far right."
+              ],
+              "animation": "black-key-groups"
+            },
+            {
+              "type": "findKeys",
+              "title": "All Groups of Two",
+              "instruction": "Play every group of two from left to right: first the left, then the right black key of the group.",
+              "targets": ["C#2", "D#2", "C#3", "D#3", "C#4", "D#4", "C#5", "D#5", "C#6", "D#6"]
+            },
+            {
+              "type": "findKeys",
+              "title": "All Groups of Three",
+              "instruction": "Now the groups of three, again from left to right – all three keys of each group.",
+              "targets": [
+                "F#2",
+                "G#2",
+                "A#2",
+                "F#3",
+                "G#3",
+                "A#3",
+                "F#4",
+                "G#4",
+                "A#4",
+                "F#5",
+                "G#5",
+                "A#5",
+                "F#6",
+                "G#6",
+                "A#6"
+              ]
+            },
+            {
+              "type": "quiz",
+              "question": "How many groups of two does your keyboard have?",
+              "answers": ["Four", "Five", "Six"],
+              "correctIndex": 1,
+              "explanation": "Five groups of two and five groups of three – the pattern repeats five times."
+            },
+            {
+              "type": "findKeys",
+              "title": "Across the Keyboard",
+              "instruction": "Play any group of three and then any group of two – where on the keyboard is up to you.",
+              "targets": ["F#4", "G#4", "A#4", "C#4", "D#4"],
+              "ordered": true,
+              "anyOctave": true
+            }
+          ]
+        },
+        {
+          "id": "s0.3",
+          "title": "Finding C",
+          "goal": "You can find every C, and middle C.",
+          "strands": ["reading"],
+          "estimatedMinutes": 10,
+          "introducesCards": [
+            {"id": "term:mittleres-c", "label": "Middle C (C4) – C3 on the keyboard"}
+          ],
+          "steps": [
+            {
+              "type": "explain",
+              "title": "C Is to the Left of the Group of Two",
+              "paragraphs": [
+                "Look at a group of two: the white key directly to its left is a C. That is how you find every C on the keyboard, wherever it is.",
+                "Your keyboard has six Cs – the lowest key on the far left, the highest on the far right and four in between."
+              ],
+              "animation": "find-c"
+            },
+            {
+              "type": "findKeys",
+              "title": "All Cs Going Up",
+              "instruction": "Play all six Cs from left to right.",
+              "targets": ["C2", "C3", "C4", "C5", "C6", "C7"]
+            },
+            {
+              "type": "explain",
+              "title": "Middle C",
+              "paragraphs": [
+                "One C is special: middle C. It is roughly in the middle of the keyboard, right in front of you when you sit centered. Later, you will learn to read music starting from here.",
+                "Pianostride calls it middle C (C4) – your keyboard calls it C3. Yamaha counts the octaves differently from sheet music and textbooks; the key is the same."
+              ],
+              "animation": "middle-c"
+            },
+            {
+              "type": "quiz",
+              "question": "Where is middle C? Play it.",
+              "answerMIDI": "C4",
+              "explanation": "Middle C is the third C from the left – your keyboard calls it C3."
+            },
+            {
+              "type": "findKeys",
+              "title": "All Cs Going Down",
+              "instruction": "And back again: all Cs from right to left.",
+              "targets": ["C7", "C6", "C5", "C4", "C3", "C2"]
+            },
+            {
+              "type": "quiz",
+              "question": "Which white key is directly to the left of every group of two?",
+              "answers": ["C", "D", "F"],
+              "correctIndex": 0,
+              "explanation": "To the left of a group of two there is always a C, to the left of a group of three an F."
+            }
+          ]
+        },
+        {
+          "id": "s0.4",
+          "title": "Finger Numbers & Hand Shape",
+          "goal": "You know fingers 1–5 on both hands and play with a natural hand shape.",
+          "strands": ["technique"],
+          "estimatedMinutes": 10,
+          "introducesCards": [
+            {"id": "term:fingernummern", "label": "Finger Numbers 1–5"}
+          ],
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Let Your Arm Hang",
+              "paragraphs": [
+                "Let one arm hang loosely by your side and look at your hand: the fingers are slightly curved, as if you were holding a small ball. Take exactly this shape to the keys.",
+                "The fingertips play, the wrist stays loose. You don't need strength – the key goes down with very little weight."
+              ],
+              "animation": "hand-shape"
+            },
+            {
+              "type": "explain",
+              "title": "Fingers 1 to 5",
+              "paragraphs": [
+                "Sheet music uses small numbers for the fingers: thumb 1, index finger 2, middle finger 3, ring finger 4, little finger 5 – the same on both hands.",
+                "Because the hands mirror each other, the right hand plays 1-2-3-4-5 going up from C, and the left hand plays 5-4-3-2-1 going up from C."
+              ],
+              "animation": "finger-numbers"
+            },
+            {
+              "type": "play",
+              "title": "Right Hand: 1-2-3-4-5",
+              "scoreRef": {
+                "tnt": "title: Five Fingers, Right Hand\ntime: 4/4\ntempo: 60\nRH: C4q:1 D4q:2 E4q:3 F4q:4 | G4q:5 F4q:4 E4q:3 D4q:2 | C4w:1 |."
+              },
+              "mode": "wait",
+              "hands": "right"
+            },
+            {
+              "type": "play",
+              "title": "Left Hand: 5-4-3-2-1",
+              "scoreRef": {
+                "tnt": "title: Five Fingers, Left Hand\ntime: 4/4\ntempo: 60\nLH: C3q:5 D3q:4 E3q:3 F3q:2 | G3q:1 F3q:2 E3q:3 D3q:4 | C3w:5 |."
+              },
+              "mode": "wait",
+              "hands": "left"
+            },
+            {
+              "type": "quiz",
+              "question": "Which finger is number 3?",
+              "answers": ["Index finger", "Middle finger", "Ring finger"],
+              "correctIndex": 1,
+              "explanation": "The middle finger is number 3 on both hands."
+            }
+          ]
+        },
+        {
+          "id": "s0.5",
+          "title": "The Beat",
+          "goal": "You play evenly with the metronome.",
+          "strands": ["rhythm"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "The Beat",
+              "paragraphs": [
+                "Music has a heartbeat: the beat. It keeps going steadily, even when no note is sounding. The metronome makes it audible.",
+                "At 60 beats per minute there is one click every second. Play exactly with the click and count along quietly: 1, 2, 3, 4."
+              ],
+              "animation": "beat-pulse"
+            },
+            {
+              "type": "listen",
+              "title": "Quarter Notes on Middle C",
+              "scoreRef": {
+                "tnt": "title: Beat on Middle C\ntime: 4/4\ntempo: 60\nRH: C4q:3 C4q C4q C4q | C4q C4q C4q C4q | C4q C4q C4q C4q | C4q C4q C4q C4q |."
+              }
+            },
+            {
+              "type": "play",
+              "title": "Play Along with the Beat",
+              "scoreRef": {
+                "tnt": "title: Beat on Middle C\ntime: 4/4\ntempo: 60\nRH: C4q:3 C4q C4q C4q | C4q C4q C4q C4q | C4q C4q C4q C4q | C4q C4q C4q C4q |."
+              },
+              "mode": "tempo",
+              "hands": "right"
+            },
+            {
+              "type": "explain",
+              "title": "Long and Short",
+              "paragraphs": [
+                "Notes have different lengths. A short note lasts one beat – say “ta”. A long note lasts two beats – say “ta–a” and hold the key until the second beat is over.",
+                "You don't need sheet music for this yet: listen, speak along, then play it back."
+              ],
+              "animation": "note-values"
+            },
+            {
+              "type": "rhythm",
+              "title": "Play Back Long–Short",
+              "mode": "listenAndRepeat",
+              "count": 2,
+              "patternTNT": "time: 4/4\ntempo: 60\nRH: C4h C4q C4q | C4h C4h |."
+            },
+            {
+              "type": "rhythm",
+              "title": "Another Pattern",
+              "mode": "listenAndRepeat",
+              "count": 2,
+              "patternTNT": "time: 4/4\ntempo: 60\nRH: C4q C4q C4h | C4h C4q C4q |."
+            }
+          ]
+        },
+        {
+          "id": "s0.6",
+          "title": "High and Low",
+          "goal": "You hear the direction and play up or down.",
+          "strands": ["ear", "reading"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Right Is High, Left Is Low",
+              "paragraphs": [
+                "The further right a key is, the higher it sounds; the further left, the lower. So on the keyboard, going up means going right.",
+                "You are about to hear two notes. Just decide which one was higher, and play it back."
+              ],
+              "animation": "high-low"
+            },
+            {
+              "type": "ear",
+              "kind": "higherLower",
+              "level": 1,
+              "count": 6,
+              "title": "Which Note Is Higher?"
+            },
+            {
+              "type": "explain",
+              "title": "Step or Skip",
+              "paragraphs": [
+                "Moving to the white key right next door is a step. Leaving out keys makes it a skip.",
+                "Melodies consist almost entirely of steps and small skips. If you can hear and see both, you will be much more confident at sight-reading later."
+              ],
+              "animation": "steps-and-skips"
+            },
+            {
+              "type": "listen",
+              "title": "Steps and One Skip",
+              "scoreRef": {
+                "tnt": "title: Steps and One Skip\ntime: 4/4\ntempo: 72\nRH: C4q:1 D4q:2 E4q:3 F4q:4 | G4h:5 C4h:1 | G4q:5 F4q:4 E4q:3 D4q:2 | C4w:1 |."
+              }
+            },
+            {
+              "type": "play",
+              "title": "Follow the Arrows",
+              "scoreRef": {
+                "tnt": "title: Up and Down\ntime: 4/4\ntempo: 72\nRH: C4q:1 D4q:2 E4q:3 D4q:2 | C4q:1 E4q:3 G4h:5 | G4q:5 F4q:4 E4q:3 D4q:2 | C4w:1 |."
+              },
+              "mode": "wait",
+              "hands": "right"
+            },
+            {
+              "type": "quiz",
+              "question": "You play C, then D, then E. Which way are you going?",
+              "answers": ["Up – to the right", "Down – to the left"],
+              "correctIndex": 0
+            }
+          ]
+        },
+        {
+          "id": "s0.7",
+          "title": "Playing on Black Keys",
+          "goal": "You play your first own music.",
+          "strands": ["creative", "ear"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "There Are No Wrong Notes Here",
+              "paragraphs": [
+                "The five black keys of a group of three and a group of two sound good together in any order. Musicians call this the pentatonic scale; it is found in folk songs all over the world.",
+                "In call and response, the app plays two measures, then you answer with two measures. Play whatever comes to mind – few notes, repetitions and rests are all welcome."
+              ],
+              "animation": "call-and-response"
+            },
+            {
+              "type": "findKeys",
+              "title": "Your Five Notes",
+              "instruction": "Play the group of three in the middle and the group of two to its right, from left to right.",
+              "targets": ["F#4", "G#4", "A#4", "C#5", "D#5"]
+            },
+            {
+              "type": "listen",
+              "title": "What an Answer Can Sound Like",
+              "scoreRef": {
+                "tnt": "title: Pentatonic Answer\ntime: 4/4\ntempo: 72\nRH: F#4q:1 G#4q:2 A#4h:3 | C#5q:4 A#4q:3 G#4h:2 | A#4q:3 G#4q:2 F#4q:1 G#4q:2 | F#4w:1 |."
+              }
+            },
+            {
+              "type": "improvise",
+              "title": "Call and Response",
+              "scale": "majorPentatonic",
+              "tonic": "F#",
+              "backing": "I IV I V",
+              "bars": 8,
+              "callAndResponse": true,
+              "tempo": 72,
+              "required": true
+            },
+            {
+              "type": "improvise",
+              "title": "Free Play",
+              "scale": "majorPentatonic",
+              "tonic": "F#",
+              "backing": "I IV I V",
+              "bars": 8,
+              "callAndResponse": false,
+              "tempo": 72
+            }
+          ]
+        },
+        {
+          "id": "s0.8",
+          "title": "Stage 0 Finale",
+          "goal": "You play all Cs in tempo and “Hot Cross Buns” on the black keys.",
+          "strands": ["reading", "rhythm", "technique", "ear", "harmony", "creative"],
+          "estimatedMinutes": 15,
+          "isStageFinal": true,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Your First Performance",
+              "paragraphs": [
+                "To finish the first stage you play two short pieces: all Cs in tempo and “Hot Cross Buns” on the black keys. You already know both in small parts.",
+                "First you practice without pressure, then in tempo with the metronome. Two stars in tempo unlock stage 1 – and if it doesn't work out today, tomorrow is a good day for it."
+              ]
+            },
+            {
+              "type": "listen",
+              "title": "All Cs in Tempo – Listen",
+              "scoreRef": {
+                "tnt": "title: All Cs in Tempo\ntime: 4/4\ntempo: 60\nRH: rw | C4h:3 C5h:3 | C6h:3 C7h:3 | C6h:3 C5h:3 | C4h:3 rh | rw |.\nLH: C2h:3 C3h:3 | rw | rw | rw | rh C3h:3 | C2w:3 |."
+              }
+            },
+            {
+              "type": "play",
+              "title": "All Cs – No Rush",
+              "scoreRef": {
+                "tnt": "title: All Cs in Tempo\ntime: 4/4\ntempo: 60\nRH: rw | C4h:3 C5h:3 | C6h:3 C7h:3 | C6h:3 C5h:3 | C4h:3 rh | rw |.\nLH: C2h:3 C3h:3 | rw | rw | rw | rh C3h:3 | C2w:3 |."
+              },
+              "mode": "wait",
+              "hands": "both"
+            },
+            {
+              "type": "play",
+              "title": "All Cs in Tempo",
+              "scoreRef": {
+                "tnt": "title: All Cs in Tempo\ntime: 4/4\ntempo: 60\nRH: rw | C4h:3 C5h:3 | C6h:3 C7h:3 | C6h:3 C5h:3 | C4h:3 rh | rw |.\nLH: C2h:3 C3h:3 | rw | rw | rw | rh C3h:3 | C2w:3 |."
+              },
+              "mode": "tempo",
+              "hands": "both",
+              "tempoPercent": 100,
+              "targetTempoPercent": 100
+            },
+            {
+              "type": "listen",
+              "title": "Hot Cross Buns – Performance",
+              "scoreRef": {"piece": "hot-cross-buns", "variant": "schwarz"}
+            },
+            {
+              "type": "play",
+              "title": "Hot Cross Buns – by Ear",
+              "scoreRef": {"piece": "hot-cross-buns", "variant": "schwarz"},
+              "mode": "wait",
+              "hands": "right",
+              "helpLevel": "A"
+            },
+            {
+              "type": "play",
+              "title": "Hot Cross Buns in Tempo",
+              "scoreRef": {"piece": "hot-cross-buns", "variant": "schwarz"},
+              "mode": "tempo",
+              "hands": "right",
+              "tempoPercent": 75,
+              "targetTempoPercent": 100
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+Pianostride Grand (piano sound of the app)
+
+Based on: "Salamander Grand Piano V3" by Alexander Holm (Yamaha C5),
+License: Creative Commons Attribution 3.0 (CC BY 3.0),
+https://creativecommons.org/licenses/by/3.0/
+Source: https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html
+(SalamanderGrandPianoV3+20161209_44khz16bit.tar.xz)
+Tuning after the "Retuned" version by Markus Fiedler.
+
+Changes for Pianostride: 4 of 16 velocity layers (v4, v8, v11, v14), recordings shortened
+to 2.5–6.5 s depending on the range and faded out at the end, combined into a SoundFont 2
+(SF2 2.01) with tools/piano-soundbank/build_sf2.py.

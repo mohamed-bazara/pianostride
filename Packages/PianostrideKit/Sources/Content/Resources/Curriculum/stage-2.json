@@ -1,0 +1,625 @@
+{
+  "version": 1,
+  "stages": [
+    {
+      "id": "s2",
+      "number": 2,
+      "title": "Expanding the Right Hand",
+      "subtitle": "Month 2",
+      "summary": "Out of C position: 3/4 time, pickup, eighth notes, the first sharp and daily sight-reading – all the way to “Happy Birthday”.",
+      "helpLevel": "B",
+      "finalLessonID": "s2.10",
+      "lessons": [
+        {
+          "id": "s2.1",
+          "title": "3/4 Time",
+          "goal": "You feel 3/4 time and count the dotted half note.",
+          "strands": ["rhythm"],
+          "estimatedMinutes": 10,
+          "introducesCards": [
+            "rhythm:dotted-half",
+            {"id": "term:drei-viertel-takt", "label": "3/4 Time"}
+          ],
+          "steps": [
+            {
+              "type": "explain",
+              "title": "One – Two – Three",
+              "paragraphs": [
+                "In 3/4 time every measure has three beats. The one is stressed, two and three are light: ONE two three, ONE two three – the beat of a waltz.",
+                "A dot after a note makes it half as long again. So the dotted half note lasts three beats and fills an entire measure in 3/4 time."
+              ],
+              "animation": "three-four-time",
+              "snippetTNT": "time: 3/4\nRH: C4q C4q C4q | C4h C4q | C4h. |."
+            },
+            {
+              "type": "listen",
+              "title": "Waltz Beat",
+              "scoreRef": {
+                "tnt": "title: Waltz Beat\ntime: 3/4\ntempo: 100\nRH: E4h.:3 | F4h.:4 | G4q:5 F4q:4 E4q:3 | D4h.:2 | E4h.:3 | F4h.:4 | E4q:3 D4q:2 E4q:3 | C4h.:1 |.\nLH: C3q [E3 G3]q [E3 G3]q | G2q [B2 F3]q [B2 F3]q | C3q [E3 G3]q [E3 G3]q | G2q [B2 D3]q [B2 D3]q |\nLH: C3q [E3 G3]q [E3 G3]q | G2q [B2 F3]q [B2 F3]q | C3q [E3 G3]q [E3 G3]q | C3h. |."
+              }
+            },
+            {
+              "type": "rhythm",
+              "title": "Reading Rhythm in 3/4",
+              "mode": "read",
+              "count": 2,
+              "patternTNT": "time: 3/4\ntempo: 80\nRH: C4q C4q C4q | C4h C4q | C4q C4h | C4h. |."
+            },
+            {
+              "type": "rhythm",
+              "title": "Playing Back Rhythm in 3/4",
+              "mode": "listenAndRepeat",
+              "count": 2,
+              "patternTNT": "time: 3/4\ntempo: 80\nRH: C4h C4q | C4h. | C4q C4q C4q | C4h. |."
+            },
+            {
+              "type": "play",
+              "title": "Melody in 3/4 Time",
+              "scoreRef": {
+                "tnt": "title: Melody in 3/4 Time\ntime: 3/4\ntempo: 84\nRH: C4h:1 E4q:3 | G4h.:5 | F4h:4 D4q:2 | E4h.:3 | E4q:3 F4q:4 G4q:5 | F4h:4 D4q:2 | E4q:3 D4q:2 C4q:1 | C4h.:1 |."
+              },
+              "mode": "tempo",
+              "hands": "right",
+              "tempoPercent": 85,
+              "targetTempoPercent": 100
+            }
+          ]
+        },
+        {
+          "id": "s2.2",
+          "title": "Out of Position: A and Treble C",
+          "goal": "You leave the position and find your way back; treble C in the third space is your new landmark note.",
+          "strands": ["reading", "technique"],
+          "estimatedMinutes": 12,
+          "introducesCards": ["note:treble:A4", "note:treble:C5"],
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Out of Position",
+              "paragraphs": [
+                "So far your hand has stayed in C position. Now there are notes outside it – so the hand changes position, ideally where there is time for it: during rests or on a long note.",
+                "In this position shift, it is not a single finger that jumps; the whole hand moves. Glance over, set your hand down in the new position, keep playing."
+              ],
+              "animation": "position-shift"
+            },
+            {
+              "type": "explain",
+              "title": "Treble C",
+              "paragraphs": [
+                "Your third landmark note is treble C, one octave above middle C. It sits in the third space, right in the middle of the staff.",
+                "A lies in the second space, directly above G. With middle C, treble G and treble C you have three fixed points from which you count on in steps."
+              ],
+              "animation": "staff-lines",
+              "snippetTNT": "time: 4/4\nRH: C4h G4h | C5w |."
+            },
+            {
+              "type": "play",
+              "title": "Position Shift During Rests",
+              "scoreRef": {
+                "tnt": "title: Position Shift During Rests\ntime: 4/4\ntempo: 72\nRH: C4q:1 D4q:2 E4q:3 F4q:4 | G4h:5 rh | F4q:1 G4q:2 A4q:3 C5q:5 | A4h:3 rh |\nRH: G4q:2 A4q:3 F4q:1 G4q:2 | A4h:3 rh | G4q:5 F4q:4 E4q:3 D4q:2 | C4w:1 |."
+              },
+              "mode": "wait",
+              "hands": "right"
+            },
+            {
+              "type": "listen",
+              "title": "All My Little Ducklings – Listen",
+              "scoreRef": {"piece": "alle-meine-entchen", "variant": "rh"}
+            },
+            {
+              "type": "play",
+              "title": "All My Little Ducklings (Alle meine Entchen)",
+              "scoreRef": {"piece": "alle-meine-entchen", "variant": "rh"},
+              "mode": "wait",
+              "hands": "right"
+            },
+            {
+              "type": "play",
+              "title": "All My Little Ducklings in Tempo",
+              "scoreRef": {"piece": "alle-meine-entchen", "variant": "rh"},
+              "mode": "tempo",
+              "hands": "right",
+              "tempoPercent": 75,
+              "targetTempoPercent": 100
+            },
+            {
+              "type": "quiz",
+              "question": "Where is treble C written?",
+              "answers": ["In the third space", "On the third line", "On a ledger line above the staff"],
+              "correctIndex": 0
+            }
+          ]
+        },
+        {
+          "id": "s2.3",
+          "title": "G Position",
+          "goal": "You play from G to D in the new G position.",
+          "strands": ["reading"],
+          "estimatedMinutes": 10,
+          "introducesCards": ["note:treble:B4", "note:treble:D5"],
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Thumb on G",
+              "paragraphs": [
+                "For the G position the thumb moves to the G above middle C; the other fingers lie on A, B, C and D. You already know three of these notes: G, A and treble C.",
+                "New are the B on the middle line and the D on the fourth line. The black key to the left of B is called B♭ (“B flat”) – it comes later."
+              ],
+              "animation": "g-position",
+              "snippetTNT": "time: 4/4\nRH: G4q:1 A4q:2 B4q:3 C5q:4 | D5w:5 |."
+            },
+            {
+              "type": "game",
+              "game": "noteFlash",
+              "parameters": {"clef": "treble", "preset": "gPosition", "mode": "seconds60"},
+              "title": "Note Flash: G Position",
+              "required": true
+            },
+            {
+              "type": "play",
+              "title": "G Position Up and Down",
+              "scoreRef": {
+                "tnt": "title: G Position\ntime: 4/4\ntempo: 72\nRH: G4q:1 A4q:2 B4q:3 C5q:4 | D5h:5 D5h | D5q:5 C5q:4 B4q:3 A4q:2 | G4w:1 |."
+              },
+              "mode": "wait",
+              "hands": "right"
+            },
+            {
+              "type": "play",
+              "title": "Melody in G Position",
+              "scoreRef": {
+                "tnt": "title: Melody in G Position\ntime: 4/4\ntempo: 80\nRH: G4q:1 B4q:3 D5h:5 | C5q:4 B4q:3 A4h:2 | B4q:3 C5q:4 D5q:5 B4q:3 | A4h:2 G4h:1 |\nRH: D5q:5 C5q:4 B4q:3 A4q:2 | B4q:3 A4q:2 G4h:1 |."
+              },
+              "mode": "wait",
+              "hands": "right"
+            },
+            {
+              "type": "play",
+              "title": "Melody in G Position in Tempo",
+              "scoreRef": {
+                "tnt": "title: Melody in G Position\ntime: 4/4\ntempo: 80\nRH: G4q:1 B4q:3 D5h:5 | C5q:4 B4q:3 A4h:2 | B4q:3 C5q:4 D5q:5 B4q:3 | A4h:2 G4h:1 |\nRH: D5q:5 C5q:4 B4q:3 A4q:2 | B4q:3 A4q:2 G4h:1 |."
+              },
+              "mode": "tempo",
+              "hands": "right",
+              "tempoPercent": 80,
+              "targetTempoPercent": 100
+            },
+            {
+              "type": "quiz",
+              "question": "What is the note on the middle line called?",
+              "answers": ["A", "B", "C"],
+              "correctIndex": 1,
+              "explanation": "B sits on the middle line – directly above the A in the second space. C is one key higher, in the third space."
+            }
+          ]
+        },
+        {
+          "id": "s2.4",
+          "title": "The Pickup",
+          "goal": "You play pieces that start before the “1”.",
+          "strands": ["rhythm", "reading"],
+          "estimatedMinutes": 10,
+          "introducesCards": [
+            {"id": "term:auftakt", "label": "Pickup"}
+          ],
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Before the One",
+              "paragraphs": [
+                "Some melodies don't start on the one but just before it. This incomplete first measure is called a pickup; in return, the last measure is shorter by exactly that amount.",
+                "The app counts in, and you start on the last beat before the one. Count along silently and aim for the one."
+              ],
+              "animation": "pickup",
+              "snippetTNT": "time: 3/4\npickup: 1/4\nRH: G4q | C5h E4q | C4h |."
+            },
+            {
+              "type": "listen",
+              "title": "Pickup – Listen",
+              "scoreRef": {
+                "tnt": "title: Pickup in 4/4 Time\ntime: 4/4\ntempo: 80\npickup: 1/4\nRH: G4q:5 | E4q:3 F4q:4 G4h:5 | E4q:3 D4q:2 C4q:1 G4q:5 | E4q:3 F4q:4 G4q:5 E4q:3 | D4q:2 C4h:1 |."
+              }
+            },
+            {
+              "type": "play",
+              "title": "Pickup in 4/4 Time",
+              "scoreRef": {
+                "tnt": "title: Pickup in 4/4 Time\ntime: 4/4\ntempo: 80\npickup: 1/4\nRH: G4q:5 | E4q:3 F4q:4 G4h:5 | E4q:3 D4q:2 C4q:1 G4q:5 | E4q:3 F4q:4 G4q:5 E4q:3 | D4q:2 C4h:1 |."
+              },
+              "mode": "tempo",
+              "hands": "right",
+              "tempoPercent": 85,
+              "targetTempoPercent": 100
+            },
+            {
+              "type": "listen",
+              "title": "Happy Birthday – the Beginning",
+              "scoreRef": {"piece": "happy-birthday", "variant": "rh"},
+              "measures": [0, 4]
+            },
+            {
+              "type": "play",
+              "title": "Happy Birthday – the Beginning",
+              "scoreRef": {"piece": "happy-birthday", "variant": "rh"},
+              "mode": "wait",
+              "hands": "right",
+              "measures": [0, 4]
+            },
+            {
+              "type": "play",
+              "title": "Happy Birthday – the Beginning in Tempo",
+              "scoreRef": {"piece": "happy-birthday", "variant": "rh"},
+              "mode": "tempo",
+              "hands": "right",
+              "tempoPercent": 70,
+              "targetTempoPercent": 90,
+              "measures": [0, 4]
+            }
+          ]
+        },
+        {
+          "id": "s2.5",
+          "title": "Eighth Notes",
+          "goal": "You play eighth notes: two eighth notes last as long as one quarter note.",
+          "strands": ["rhythm"],
+          "estimatedMinutes": 10,
+          "introducesCards": ["rhythm:eighth"],
+          "steps": [
+            {
+              "type": "explain",
+              "title": "1 and 2 and",
+              "paragraphs": [
+                "An eighth note lasts half a beat. Two eighth notes together are as long as one quarter note; in notation they are often joined by a bar, the beam.",
+                "Now count in halves: “1 and 2 and 3 and 4 and”. The number falls on the beat, the “and” exactly in between."
+              ],
+              "animation": "eighth-notes",
+              "snippetTNT": "time: 4/4\nRH: C4q C4e C4e C4q C4e C4e |."
+            },
+            {
+              "type": "rhythm",
+              "title": "Reading Eighth Notes",
+              "mode": "read",
+              "count": 2,
+              "patternTNT": "time: 4/4\ntempo: 66\nRH: C4q C4q C4e C4e C4q | C4e C4e C4e C4e C4h | C4q C4e C4e C4q C4q | C4e C4e C4q C4h |."
+            },
+            {
+              "type": "rhythm",
+              "title": "Playing Back Eighth Notes",
+              "mode": "listenAndRepeat",
+              "count": 4,
+              "generatorLevel": 2
+            },
+            {
+              "type": "play",
+              "title": "Melody with Eighth Notes",
+              "scoreRef": {
+                "tnt": "title: Melody with Eighth Notes\ntime: 4/4\ntempo: 72\nRH: C4q:1 D4e:2 E4e:3 F4q:4 G4q:5 | G4e:5 F4e:4 E4e:3 D4e:2 C4h:1 |\nRH: E4q:3 E4e E4e F4q:4 G4q:5 | F4e:4 E4e:3 D4e:2 E4e:3 C4h:1 |."
+              },
+              "mode": "wait",
+              "hands": "right"
+            },
+            {
+              "type": "play",
+              "title": "Melody with Eighth Notes in Tempo",
+              "scoreRef": {
+                "tnt": "title: Melody with Eighth Notes\ntime: 4/4\ntempo: 72\nRH: C4q:1 D4e:2 E4e:3 F4q:4 G4q:5 | G4e:5 F4e:4 E4e:3 D4e:2 C4h:1 |\nRH: E4q:3 E4e E4e F4q:4 G4q:5 | F4e:4 E4e:3 D4e:2 E4e:3 C4h:1 |."
+              },
+              "mode": "tempo",
+              "hands": "right",
+              "tempoPercent": 80,
+              "targetTempoPercent": 100
+            }
+          ]
+        },
+        {
+          "id": "s2.6",
+          "title": "Dotted Quarter Note and Tie",
+          "goal": "You play “long–short” as a dotted quarter note and hold notes across the bar line.",
+          "strands": ["rhythm", "reading"],
+          "estimatedMinutes": 12,
+          "introducesCards": [
+            "rhythm:dotted-quarter",
+            {"id": "term:haltebogen", "label": "Tie"},
+            "note:treble:G3"
+          ],
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Long – Short",
+              "paragraphs": [
+                "The dotted quarter note lasts one and a half beats, the eighth note after it the remaining half. Together that sounds like “long – short”: count “1 – and 2” and play the eighth note on the “and”.",
+                "The original rhythm of “Ode to Joy” also contains a low note: the G below middle C, directly below the second ledger line. The thumb reaches it with a small jump to the left."
+              ],
+              "animation": "dotted-quarter",
+              "snippetTNT": "time: 4/4\nRH: E4q. D4e D4h |."
+            },
+            {
+              "type": "explain",
+              "title": "The Tie",
+              "paragraphs": [
+                "A tie connects two equal notes. The second one is not struck again – you simply keep holding, even across the bar line.",
+                "Don't confuse them: a curve over different notes is a slur and means “play legato”; a tie between equal notes means “keep holding”."
+              ],
+              "animation": "tie",
+              "snippetTNT": "time: 4/4\nRH: C4h G4q C4q~ | C4h E4h |."
+            },
+            {
+              "type": "rhythm",
+              "title": "Reading Long – Short",
+              "mode": "read",
+              "count": 2,
+              "patternTNT": "time: 4/4\ntempo: 72\nRH: C4q. C4e C4h | C4q C4q. C4e C4q | C4h C4q C4q~ | C4q C4q C4h |."
+            },
+            {
+              "type": "play",
+              "title": "Tie Across the Bar Line",
+              "scoreRef": {
+                "tnt": "title: Tie and Dotted Quarter Note\ntime: 4/4\ntempo: 80\nRH: E4q:3 F4q:4 G4h:5 | G4q:5 F4q:4 E4q:3 D4q:2~ | D4q:2 E4q:3 C4h:1 | E4q.:3 D4e:2 C4h:1 |."
+              },
+              "mode": "tempo",
+              "hands": "right",
+              "tempoPercent": 85,
+              "targetTempoPercent": 100
+            },
+            {
+              "type": "listen",
+              "title": "Ode to Joy in the Original Rhythm",
+              "scoreRef": {"piece": "ode-an-die-freude", "variant": "rh-original"}
+            },
+            {
+              "type": "play",
+              "title": "Ode to Joy – Original Rhythm",
+              "scoreRef": {"piece": "ode-an-die-freude", "variant": "rh-original"},
+              "mode": "wait",
+              "hands": "right"
+            },
+            {
+              "type": "play",
+              "title": "Ode to Joy – Original Rhythm in Tempo",
+              "scoreRef": {"piece": "ode-an-die-freude", "variant": "rh-original"},
+              "mode": "tempo",
+              "hands": "right",
+              "tempoPercent": 70,
+              "targetTempoPercent": 100
+            }
+          ]
+        },
+        {
+          "id": "s2.7",
+          "title": "The First Sharp: F♯",
+          "goal": "You can read the sharp sign and get to know G major.",
+          "strands": ["reading", "ear"],
+          "estimatedMinutes": 12,
+          "introducesCards": ["note:treble:F#4", "key:G"],
+          "steps": [
+            {
+              "type": "explain",
+              "title": "The Sharp",
+              "paragraphs": [
+                "A sharp (♯) in front of a note raises it by a half step: you play the next key to its right. F becomes F♯ (“F sharp”), the black key between F and G.",
+                "A sharp directly in front of a note applies until the end of the measure."
+              ],
+              "animation": "sharp-sign",
+              "snippetTNT": "time: 4/4\nRH: F4h F#4h | G4w |."
+            },
+            {
+              "type": "explain",
+              "title": "G Major",
+              "paragraphs": [
+                "If the sharp is right at the start of the line, on the top line, every F in the piece becomes F♯. This key signature stands for G major.",
+                "In G position the thumb plays the F♯: it briefly slides one key to the left and straight back to G."
+              ],
+              "animation": "g-position",
+              "snippetTNT": "key: G\ntime: 4/4\nRH: G4q:1 A4q:2 B4q:3 C5q:4 | D5h:5 F#4h:1 | G4w:1 |."
+            },
+            {
+              "type": "game",
+              "game": "noteFlash",
+              "parameters": {"clef": "treble", "range": ["E4", "G4"], "accidentals": "sharps", "mode": "zen"},
+              "title": "Note Flash: F or F♯?",
+              "required": true
+            },
+            {
+              "type": "play",
+              "title": "Melody in G Major",
+              "scoreRef": {
+                "tnt": "title: Melody in G Major\nkey: G\ntime: 4/4\ntempo: 72\nRH: G4q:1 A4q:2 B4q:3 G4q:1 | F#4q:1 G4q:1 A4h:2 | B4q:3 C5q:4 D5q:5 B4q:3 | A4q:2 F#4q:1 G4h:1 |."
+              },
+              "mode": "wait",
+              "hands": "right"
+            },
+            {
+              "type": "play",
+              "title": "Melody in G Major in Tempo",
+              "scoreRef": {
+                "tnt": "title: Melody in G Major\nkey: G\ntime: 4/4\ntempo: 72\nRH: G4q:1 A4q:2 B4q:3 G4q:1 | F#4q:1 G4q:1 A4h:2 | B4q:3 C5q:4 D5q:5 B4q:3 | A4q:2 F#4q:1 G4h:1 |."
+              },
+              "mode": "tempo",
+              "hands": "right",
+              "tempoPercent": 80,
+              "targetTempoPercent": 100
+            },
+            {
+              "type": "listen",
+              "title": "Listen and Compare: F or F♯",
+              "scoreRef": {
+                "tnt": "title: F or F♯\ntime: 4/4\ntempo: 72\nRH: G4q A4q B4q C5q | D5q C5q B4q A4q | G4q F4q G4h | rw |\nRH: G4q A4q B4q C5q | D5q C5q B4q A4q | G4q F#4q G4h |."
+              }
+            },
+            {
+              "type": "quiz",
+              "question": "Which ending sounded as if it had “arrived”?",
+              "answers": ["The one with F", "The one with F♯"],
+              "correctIndex": 1,
+              "explanation": "The F♯ leads up to G – that makes the ending sound finished in G major."
+            }
+          ]
+        },
+        {
+          "id": "s2.8",
+          "title": "Hearing Intervals",
+          "goal": "You can tell 2nds, 3rds and 5ths apart by ear.",
+          "strands": ["ear"],
+          "estimatedMinutes": 10,
+          "introducesCards": ["interval:M2", "interval:M3", "interval:P5"],
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Hearing Distances",
+              "paragraphs": [
+                "Two notes in a row form an interval. You know three from C position: the 2nd (second, the neighboring key), the 3rd (third, one key skipped) and the 5th (fifth, thumb and little finger).",
+                "The 2nd sounds like walking on, the 3rd like a small hop, the 5th open and wide. Trust that impression – you don't need to calculate."
+              ],
+              "animation": "intervals"
+            },
+            {
+              "type": "listen",
+              "title": "2nd, 3rd, 5th",
+              "scoreRef": {
+                "tnt": "title: 2nd, 3rd, 5th\ntime: 4/4\ntempo: 66\nRH: C4h:1 D4h:2 | C4h:1 E4h:3 | C4h:1 G4h:5 | [C4:1 G4:5]w |."
+              }
+            },
+            {
+              "type": "ear",
+              "kind": "interval",
+              "level": 1,
+              "count": 8,
+              "title": "Which Interval?"
+            },
+            {
+              "type": "play",
+              "title": "Playing Intervals",
+              "scoreRef": {
+                "tnt": "title: Playing Intervals\ntime: 4/4\ntempo: 72\nRH: C4q:1 D4q:2 C4q:1 E4q:3 | C4q:1 G4q:5 C4h:1 | G4q:5 F4q:4 G4q:5 E4q:3 | G4q:5 C4q:1 G4h:5 |."
+              },
+              "mode": "wait",
+              "hands": "right"
+            },
+            {
+              "type": "ear",
+              "kind": "echoMelody",
+              "level": 2,
+              "count": 5,
+              "title": "Echo Melodies"
+            },
+            {
+              "type": "ear",
+              "kind": "interval",
+              "level": 2,
+              "count": 8,
+              "title": "More Intervals",
+              "required": false
+            }
+          ]
+        },
+        {
+          "id": "s2.9",
+          "title": "Starting to Sight-Read",
+          "goal": "Every day you read a little unfamiliar music and play it without stopping.",
+          "strands": ["reading"],
+          "estimatedMinutes": 8,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Look First, Then Play",
+              "paragraphs": [
+                "In sight-reading you play music you have never seen before. First you have 10 to 20 seconds to look: Which time signature? Which is the lowest, which the highest note? Are there patterns that repeat?",
+                "Then you play through once in tempo, without stopping. A wrong note is quickly forgotten; a stop breaks the beat. Two or three minutes a day achieve more than one long session a week."
+              ],
+              "animation": "sight-reading-preview"
+            },
+            {
+              "type": "game",
+              "game": "sightReading",
+              "parameters": {"level": 1, "bars": 4, "hands": "right"},
+              "title": "Sight-Reading: Level 1",
+              "required": true
+            },
+            {
+              "type": "game",
+              "game": "sightReading",
+              "parameters": {"level": 2, "bars": 4, "hands": "right"},
+              "title": "Sight-Reading: Level 2",
+              "required": true
+            },
+            {
+              "type": "game",
+              "game": "sightReading",
+              "parameters": {"level": 3, "bars": 4, "hands": "right"},
+              "title": "Sight-Reading: Level 3 (3/4 Time)",
+              "required": false
+            }
+          ]
+        },
+        {
+          "id": "s2.10",
+          "title": "Stage 2 Finale",
+          "goal": "You play “Happy Birthday” with a pickup in 3/4 time and read unfamiliar measures in G position.",
+          "strands": ["reading", "rhythm", "technique", "ear", "harmony", "creative"],
+          "estimatedMinutes": 15,
+          "introducesCards": ["note:treble:E5", "note:treble:F5", "note:treble:G5"],
+          "isStageFinal": true,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Stage 2 Finale",
+              "paragraphs": [
+                "Your final piece is “Happy Birthday”: 3/4 time, pickup, eighth notes – everything from this stage in one piece. There is also a reading check in G position.",
+                "In the second part the melody climbs to the G above treble C. The new notes E, F and G lie as in C position, just one octave higher – practice them on their own first."
+              ]
+            },
+            {
+              "type": "play",
+              "title": "The High Notes",
+              "scoreRef": {
+                "tnt": "title: The High Notes\ntime: 3/4\ntempo: 80\nRH: C5q:1 E5q:3 G5q:5 | F5q:4 E5q:3 C5q:1 | D5q:2 E5q:3 D5q:2 | C5h.:1 |."
+              },
+              "mode": "wait",
+              "hands": "right"
+            },
+            {
+              "type": "listen",
+              "title": "Happy Birthday – Listen",
+              "scoreRef": {"piece": "happy-birthday", "variant": "rh"}
+            },
+            {
+              "type": "play",
+              "title": "Happy Birthday in Tempo",
+              "scoreRef": {"piece": "happy-birthday", "variant": "rh"},
+              "mode": "tempo",
+              "hands": "right",
+              "tempoPercent": 75,
+              "targetTempoPercent": 100,
+              "helpLevel": "C"
+            },
+            {
+              "type": "play",
+              "title": "Run-Through at Target Tempo",
+              "scoreRef": {"piece": "happy-birthday", "variant": "rh"},
+              "mode": "runThrough",
+              "hands": "right",
+              "tempoPercent": 100,
+              "targetTempoPercent": 100,
+              "helpLevel": "C"
+            },
+            {
+              "type": "game",
+              "game": "readingCheck",
+              "parameters": {"level": 6, "bars": 4, "hands": "right"},
+              "title": "Reading Check: G Position",
+              "required": true
+            },
+            {
+              "type": "play",
+              "title": "Bonus: Für Elise – Opening Theme",
+              "scoreRef": {"piece": "fuer-elise", "variant": "thema-rh"},
+              "mode": "wait",
+              "hands": "right",
+              "required": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

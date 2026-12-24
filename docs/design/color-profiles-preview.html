@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pianostride – three color profiles to choose from</title>
+<style>
+  :root { --serif: "New York", ui-serif, "Iowan Old Style", Georgia, serif; --sans: -apple-system, system-ui, "SF Pro Text", "Helvetica Neue", sans-serif; --round: ui-rounded, "SF Pro Rounded", -apple-system, system-ui, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 28px; font-family: var(--sans); background: #e9e6e1; color: #222; }
+  h1 { font-family: var(--serif); font-weight: 600; font-size: 30px; margin: 0 0 6px; }
+  p.lead { margin: 0 0 24px; color: #555; font-size: 15px; max-width: 900px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .option > h2 { font-family: var(--serif); font-size: 22px; margin: 0 0 4px; }
+  .option > .tag { font-size: 14px; color: #555; margin: 0 0 12px; }
+  .swatches { display: flex; gap: 6px; margin: 0 0 12px; flex-wrap: wrap; }
+  .sw { width: 54px; font-size: 10px; text-align: center; color: #444; }
+  .sw i { display: block; height: 30px; border-radius: 7px; border: 1px solid rgba(0,0,0,.12); margin-bottom: 3px; }
+  .win { display: grid; grid-template-columns: 112px 1fr; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 24px rgba(0,0,0,.18); margin-bottom: 14px; height: 330px; }
+  .side { padding: 14px 10px; background: var(--side); color: var(--sideText); font-size: 12.5px; }
+  .side div { padding: 6px 8px; border-radius: 7px; margin-bottom: 2px; }
+  .side .on { background: var(--sideSel); color: var(--sideSelText); font-weight: 600; }
+  .main { background: var(--bg); padding: 16px 18px; color: var(--text); }
+  .main h3 { font-family: var(--serif); font-weight: 600; font-size: 24px; margin: 0 0 2px; }
+  .main .sub { color: var(--text2); font-size: 12.5px; margin: 0 0 12px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px; margin-bottom: 10px; }
+  .card .t { font-weight: 600; font-size: 14px; }
+  .bar { height: 7px; background: var(--track); border-radius: 4px; margin: 9px 0; overflow: hidden; }
+  .bar b { display: block; height: 100%; width: 60%; background: var(--brand); border-radius: 4px; }
+  .row { display: flex; align-items: center; justify-content: space-between; }
+  .btn { background: var(--brand); color: var(--onBrand); font-family: var(--round); font-weight: 600; font-size: 13px; padding: 7px 14px; border-radius: 9px; }
+  .stars { color: var(--reward); font-size: 15px; letter-spacing: 2px; }
+  .num { font-family: var(--round); font-weight: 700; font-size: 20px; }
+  .kb { display: flex; height: 54px; position: relative; margin-top: 6px; }
+  .kb .w { flex: 1; background: var(--key); border: 1px solid var(--keyLine); border-radius: 0 0 5px 5px; margin-right: 1px; }
+  .kb .w.next { background: var(--brand); }
+  .kb .b { position: absolute; top: 0; width: 7.5%; height: 33px; background: var(--ebony); border-radius: 0 0 3px 3px; }
+  .chips { display: flex; gap: 6px; margin-top: 8px; font-size: 11.5px; font-weight: 600; }
+  .chip { padding: 3px 8px; border-radius: 20px; }
+  .ok { background: var(--okBg); color: var(--ok); }
+  .bad { background: var(--badBg); color: var(--bad); }
+  .note { font-size: 12.5px; color: #444; line-height: 1.45; }
+  .type { margin-top: 28px; background: #fff; border-radius: 12px; padding: 18px 22px; }
+  .type h2 { font-family: var(--serif); margin: 0 0 8px; }
+  .type .ex1 { font-family: var(--serif); font-size: 28px; font-weight: 600; }
+  .type .ex2 { font-family: var(--round); font-size: 18px; font-weight: 600; }
+  .type .ex3 { font-size: 15px; }
+</style>
+</head>
+<body>
+<h1>Pianostride gets a character of its own</h1>
+<p class="lead">Three color profiles, all derived from piano materials, all for light and dark mode. The same everywhere: green with ✓ for right, red with ✕ for wrong. Gold stands for stars, ivory white and ebony black for the keys. Instead of gray system surfaces there are warm tones and a button color of its own that the system color does not override.</p>
+
+<div class="grid">
+
+<!-- A -->
+<section class="option">
+  <h2>A · Ivory &amp; Petrol</h2>
+  <p class="tag">Calm and fresh; matches the existing app icon.</p>
+  <div class="swatches">
+    <div class="sw"><i style="background:#F6F2EA"></i>Ivory</div>
+    <div class="sw"><i style="background:#1E1C19"></i>Ebony</div>
+    <div class="sw"><i style="background:#1F6E78"></i>Petrol</div>
+    <div class="sw"><i style="background:#B08A3E"></i>Brass</div>
+    <div class="sw"><i style="background:#2E8B57"></i>right</div>
+    <div class="sw"><i style="background:#C2453A"></i>wrong</div>
+  </div>
+  <div class="win" style="--side:#EDE7DB;--sideText:#3E3A34;--sideSel:#1F6E78;--sideSelText:#fff;--bg:#F6F2EA;--text:#1E1C19;--text2:#6A6258;--card:#FFFDF9;--border:#E4DCCD;--track:#E9E2D5;--brand:#1F6E78;--onBrand:#fff;--reward:#B08A3E;--key:#FFFDF7;--keyLine:#D8D0C2;--ebony:#1E1C19;--ok:#22744A;--okBg:#DCEFE3;--bad:#A8382E;--badBg:#F6DEDA;">
+    <div class="side"><div class="on">Today</div><div>Path</div><div>Library</div><div>Training</div><div>Progress</div></div>
+    <div class="main"><h3>Good Evening</h3><p class="sub">Your plan for today · 15 minutes</p>
+      <div class="card"><div class="row"><span class="t">Stage 1 · Lesson 4</span><span class="stars">★★☆</span></div><div class="bar"><b></b></div><div class="row"><span class="num">3/5</span><span class="btn">Keep Practicing</span></div></div>
+      <div class="card"><div class="kb"><div class="w"></div><div class="w"></div><div class="w next"></div><div class="w"></div><div class="w"></div><div class="w"></div><div class="w"></div><div class="b" style="left:9%"></div><div class="b" style="left:23%"></div><div class="b" style="left:52%"></div><div class="b" style="left:66%"></div><div class="b" style="left:80%"></div></div><div class="chips"><span class="chip ok">✓ C4 found</span><span class="chip bad">✕ D4 wrong</span></div></div>
+    </div>
+  </div>
+  <div class="win" style="--side:#1B1F22;--sideText:#C9C2B6;--sideSel:#5DB7C2;--sideSelText:#0E2226;--bg:#15181A;--text:#EEE8DC;--text2:#A39B8E;--card:#20262A;--border:#2E363B;--track:#2E363B;--brand:#5DB7C2;--onBrand:#0E2226;--reward:#D9B26A;--key:#EEE8DC;--keyLine:#9C958A;--ebony:#0B0C0D;--ok:#7BD3A2;--okBg:#1F3A2C;--bad:#F29B90;--badBg:#3E2422;">
+    <div class="side"><div class="on">Today</div><div>Path</div><div>Library</div><div>Training</div><div>Progress</div></div>
+    <div class="main"><h3>Good Evening</h3><p class="sub">Your plan for today · 15 minutes</p>
+      <div class="card"><div class="row"><span class="t">Stage 1 · Lesson 4</span><span class="stars">★★☆</span></div><div class="bar"><b></b></div><div class="row"><span class="num">3/5</span><span class="btn">Keep Practicing</span></div></div>
+      <div class="card"><div class="kb"><div class="w"></div><div class="w"></div><div class="w next"></div><div class="w"></div><div class="w"></div><div class="w"></div><div class="w"></div><div class="b" style="left:9%"></div><div class="b" style="left:23%"></div><div class="b" style="left:52%"></div><div class="b" style="left:66%"></div><div class="b" style="left:80%"></div></div><div class="chips"><span class="chip ok">✓ C4 found</span><span class="chip bad">✕ D4 wrong</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- B -->
+<section class="option">
+  <h2>B · Ebony &amp; Brass</h2>
+  <p class="tag">Like a concert grand: dark sidebar, golden buttons, the most character.</p>
+  <div class="swatches">
+    <div class="sw"><i style="background:#F8F4EC"></i>Ivory</div>
+    <div class="sw"><i style="background:#1D1A17"></i>Ebony</div>
+    <div class="sw"><i style="background:#B98A33"></i>Brass</div>
+    <div class="sw"><i style="background:#6B4A33"></i>Walnut</div>
+    <div class="sw"><i style="background:#2E8B57"></i>right</div>
+    <div class="sw"><i style="background:#C2453A"></i>wrong</div>
+  </div>
+  <div class="win" style="--side:#1D1A17;--sideText:#CFC6B6;--sideSel:#B98A33;--sideSelText:#1D1A17;--bg:#F8F4EC;--text:#1D1A17;--text2:#6B6155;--card:#FFFCF6;--border:#E6DCC8;--track:#ECE3D2;--brand:#B98A33;--onBrand:#1D1A17;--reward:#B98A33;--key:#FFFDF7;--keyLine:#D8CDB8;--ebony:#1D1A17;--ok:#22744A;--okBg:#DCEFE3;--bad:#A8382E;--badBg:#F6DEDA;">
+    <div class="side"><div class="on">Today</div><div>Path</div><div>Library</div><div>Training</div><div>Progress</div></div>
+    <div class="main"><h3>Good Evening</h3><p class="sub">Your plan for today · 15 minutes</p>
+      <div class="card"><div class="row"><span class="t">Stage 1 · Lesson 4</span><span class="stars">★★☆</span></div><div class="bar"><b></b></div><div class="row"><span class="num">3/5</span><span class="btn">Keep Practicing</span></div></div>
+      <div class="card"><div class="kb"><div class="w"></div><div class="w"></div><div class="w next"></div><div class="w"></div><div class="w"></div><div class="w"></div><div class="w"></div><div class="b" style="left:9%"></div><div class="b" style="left:23%"></div><div class="b" style="left:52%"></div><div class="b" style="left:66%"></div><div class="b" style="left:80%"></div></div><div class="chips"><span class="chip ok">✓ C4 found</span><span class="chip bad">✕ D4 wrong</span></div></div>
+    </div>
+  </div>
+  <div class="win" style="--side:#0E0C0B;--sideText:#BDB3A3;--sideSel:#D9AE62;--sideSelText:#1D1A17;--bg:#151311;--text:#EFE7D8;--text2:#A89E8F;--card:#211E1A;--border:#302B25;--track:#302B25;--brand:#D9AE62;--onBrand:#1D1A17;--reward:#D9AE62;--key:#EFE7D8;--keyLine:#9A9083;--ebony:#0A0908;--ok:#7BD3A2;--okBg:#1F3A2C;--bad:#F29B90;--badBg:#3E2422;">
+    <div class="side"><div class="on">Today</div><div>Path</div><div>Library</div><div>Training</div><div>Progress</div></div>
+    <div class="main"><h3>Good Evening</h3><p class="sub">Your plan for today · 15 minutes</p>
+      <div class="card"><div class="row"><span class="t">Stage 1 · Lesson 4</span><span class="stars">★★☆</span></div><div class="bar"><b></b></div><div class="row"><span class="num">3/5</span><span class="btn">Keep Practicing</span></div></div>
+      <div class="card"><div class="kb"><div class="w"></div><div class="w"></div><div class="w next"></div><div class="w"></div><div class="w"></div><div class="w"></div><div class="w"></div><div class="b" style="left:9%"></div><div class="b" style="left:23%"></div><div class="b" style="left:52%"></div><div class="b" style="left:66%"></div><div class="b" style="left:80%"></div></div><div class="chips"><span class="chip ok">✓ C4 found</span><span class="chip bad">✕ D4 wrong</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- C -->
+<section class="option">
+  <h2>C · Midnight Blue &amp; Ivory</h2>
+  <p class="tag">Classic like a concert program: deep blue, warm paper, gold for achievements.</p>
+  <div class="swatches">
+    <div class="sw"><i style="background:#FAF7F0"></i>Paper</div>
+    <div class="sw"><i style="background:#1C1A17"></i>Ebony</div>
+    <div class="sw"><i style="background:#26416B"></i>Midnight blue</div>
+    <div class="sw"><i style="background:#B08A3E"></i>Brass</div>
+    <div class="sw"><i style="background:#2E8B57"></i>right</div>
+    <div class="sw"><i style="background:#C2453A"></i>wrong</div>
+  </div>
+  <div class="win" style="--side:#EFEAE0;--sideText:#3D3A35;--sideSel:#26416B;--sideSelText:#fff;--bg:#FAF7F0;--text:#1C1A17;--text2:#665F55;--card:#FFFFFF;--border:#E5DED1;--track:#EAE4D8;--brand:#26416B;--onBrand:#fff;--reward:#B08A3E;--key:#FFFEFA;--keyLine:#D7D0C3;--ebony:#1C1A17;--ok:#22744A;--okBg:#DCEFE3;--bad:#A8382E;--badBg:#F6DEDA;">
+    <div class="side"><div class="on">Today</div><div>Path</div><div>Library</div><div>Training</div><div>Progress</div></div>
+    <div class="main"><h3>Good Evening</h3><p class="sub">Your plan for today · 15 minutes</p>
+      <div class="card"><div class="row"><span class="t">Stage 1 · Lesson 4</span><span class="stars">★★☆</span></div><div class="bar"><b></b></div><div class="row"><span class="num">3/5</span><span class="btn">Keep Practicing</span></div></div>
+      <div class="card"><div class="kb"><div class="w"></div><div class="w"></div><div class="w next"></div><div class="w"></div><div class="w"></div><div class="w"></div><div class="w"></div><div class="b" style="left:9%"></div><div class="b" style="left:23%"></div><div class="b" style="left:52%"></div><div class="b" style="left:66%"></div><div class="b" style="left:80%"></div></div><div class="chips"><span class="chip ok">✓ C4 found</span><span class="chip bad">✕ D4 wrong</span></div></div>
+    </div>
+  </div>
+  <div class="win" style="--side:#121722;--sideText:#C3C7CF;--sideSel:#8FB0E3;--sideSelText:#101827;--bg:#0F131B;--text:#ECE7DD;--text2:#A0A3AA;--card:#1A2130;--border:#283246;--track:#283246;--brand:#8FB0E3;--onBrand:#101827;--reward:#D9B26A;--key:#ECE7DD;--keyLine:#8E949F;--ebony:#07090D;--ok:#7BD3A2;--okBg:#1F3A2C;--bad:#F29B90;--badBg:#3E2422;">
+    <div class="side"><div class="on">Today</div><div>Path</div><div>Library</div><div>Training</div><div>Progress</div></div>
+    <div class="main"><h3>Good Evening</h3><p class="sub">Your plan for today · 15 minutes</p>
+      <div class="card"><div class="row"><span class="t">Stage 1 · Lesson 4</span><span class="stars">★★☆</span></div><div class="bar"><b></b></div><div class="row"><span class="num">3/5</span><span class="btn">Keep Practicing</span></div></div>
+      <div class="card"><div class="kb"><div class="w"></div><div class="w"></div><div class="w next"></div><div class="w"></div><div class="w"></div><div class="w"></div><div class="w"></div><div class="b" style="left:9%"></div><div class="b" style="left:23%"></div><div class="b" style="left:52%"></div><div class="b" style="left:66%"></div><div class="b" style="left:80%"></div></div><div class="chips"><span class="chip ok">✓ C4 found</span><span class="chip bad">✕ D4 wrong</span></div></div>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<div class="type">
+  <h2>Type profile (the same for all three, macOS system fonts only)</h2>
+  <div class="ex1">Für Elise · Stage 2</div>
+  <div class="note">Headings and piece titles in <b>New York</b> (a serif font as on sheet music)</div><br>
+  <div class="ex2">Keep Practicing · 3/5 · 92 BPM</div>
+  <div class="note">Buttons and numbers in <b>SF Rounded</b>, friendly and easy to read</div><br>
+  <div class="ex3">Play the C with the thumb of your right hand.</div>
+  <div class="note">Body text in <b>SF Pro</b>, slightly larger than before (15 instead of 13 points) and with fewer gray hints</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,26 @@
+.DS_Store
+build/
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+.swiftpm/
+.build/
+tools/.venv/
+# Privately acquired sheet music of copyrighted songs stays local
+Content/Private/
+*.wav.tmp
+# Work trees of the agents
+.claude/worktrees/
+# Generated Xcode project (from App/project.yml)
+App/Pianostride.xcodeproj/
+tools/signing/.keychain-password
+
+# Test results (recordings) stay local
+Testergebnisse/
+
+# Saved installable app versions (e.g. version 7) stay local
+releases/
+.build-assets/
+
+# Personal working notes stay local
+private/

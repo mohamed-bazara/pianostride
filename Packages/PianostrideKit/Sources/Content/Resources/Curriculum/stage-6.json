@@ -1,0 +1,201 @@
+{
+  "version": 1,
+  "stages": [
+    {
+      "id": "s6",
+      "number": 6,
+      "title": "Two-Hand Patterns, Calm Piano Pieces",
+      "subtitle": "Months 12–18",
+      "summary": "6/8 time, triplets and sixteenth notes, accompaniment with arpeggios and Alberti bass, new keys and your own chord progressions – all the way to the “Canon in D”.",
+      "helpLevel": "D",
+      "finalLessonID": "s6.12",
+      "lessons": [
+        {
+          "id": "s6.1",
+          "title": "6/8 Time",
+          "goal": "You count in two beats",
+          "strands": ["rhythm"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You count in two beats."]
+            }
+          ]
+        },
+        {
+          "id": "s6.2",
+          "title": "Triplets",
+          "goal": "You play three notes in the time of two",
+          "strands": ["rhythm"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You play three notes in the time of two."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s6.3",
+          "title": "Arpeggio Accompaniment",
+          "goal": "You play broken chords across one to two octaves",
+          "strands": ["harmony", "technique"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You play broken chords across one to two octaves."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s6.4",
+          "title": "Alberti Bass",
+          "goal": "You play the classic accompaniment figure",
+          "strands": ["harmony", "technique"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You play the classic accompaniment figure."]
+            }
+          ]
+        },
+        {
+          "id": "s6.5",
+          "title": "Two Hands, Two Characters",
+          "goal": "You play the melody legato and accompany staccato",
+          "strands": ["technique"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You play the melody legato and accompany staccato."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s6.6",
+          "title": "Sixteenth Notes",
+          "goal": "You count and play “1 e and a”",
+          "strands": ["rhythm"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You count and play “1 e and a”."]
+            }
+          ]
+        },
+        {
+          "id": "s6.7",
+          "title": "D Major and B♭ Major",
+          "goal": "You know the keys with two sharps or flats and the circle of fifths",
+          "strands": ["reading", "harmony"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You know the keys with two sharps or flats and the circle of fifths."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s6.8",
+          "title": "Scales Across Two Octaves",
+          "goal": "You play scales with both hands together",
+          "strands": ["technique"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You play scales with both hands together."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s6.9",
+          "title": "Greensleeves",
+          "goal": "You play 6/8 time, A minor, melody and broken chords",
+          "strands": ["reading", "rhythm", "technique", "ear", "harmony", "creative"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You play 6/8 time, A minor, melody and broken chords."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s6.10",
+          "title": "Transposing",
+          "goal": "You play a piece in a different key",
+          "strands": ["harmony", "ear"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You play a piece in a different key."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s6.11",
+          "title": "Your Own Chord Progression",
+          "goal": "You compose in the Workshop",
+          "strands": ["creative"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You compose in the Workshop."]
+            }
+          ]
+        },
+        {
+          "id": "s6.12",
+          "title": "Stage 6 Finale",
+          "goal": "You play a simplified “Canon in D” with arpeggio accompaniment",
+          "strands": ["reading", "rhythm", "technique", "ear", "harmony", "creative"],
+          "estimatedMinutes": 10,
+          "isStageFinal": true,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You play a simplified “Canon in D” with arpeggio accompaniment."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "stages": [
+    {
+      "id": "s7",
+      "number": 7,
+      "title": "Intermediate",
+      "subtitle": "Months 18–24",
+      "summary": "Keys with up to four sharps or flats, seventh chords, ornaments and phrasing, Burgmüller and ragtime – all the way to “The Entertainer”.",
+      "helpLevel": "D",
+      "finalLessonID": "s7.10",
+      "lessons": [
+        {
+          "id": "s7.1",
+          "title": "Keys with up to 4 Sharps or Flats",
+          "goal": "You move confidently around the circle of fifths",
+          "strands": ["reading"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You move confidently around the circle of fifths."]
+            }
+          ]
+        },
+        {
+          "id": "s7.2",
+          "title": "Minor Forms and Chromatic Scale",
+          "goal": "You play harmonic minor, melodic minor and the chromatic scale",
+          "strands": ["technique", "ear"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You play harmonic minor, melodic minor and the chromatic scale."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s7.3",
+          "title": "Seventh Chords",
+          "goal": "You play maj7, m7 and 7 in suitable voicings",
+          "strands": ["harmony"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You play maj7, m7 and 7 in suitable voicings."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s7.4",
+          "title": "Ornaments",
+          "goal": "You play grace notes and trills",
+          "strands": ["technique"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You play grace notes and trills."]
+            }
+          ]
+        },
+        {
+          "id": "s7.5",
+          "title": "Phrasing and Rubato",
+          "goal": "You shape music through timing",
+          "strands": ["creative", "ear"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You shape music through timing."]
+            }
+          ]
+        },
+        {
+          "id": "s7.6",
+          "title": "Burgmüller: “La Candeur”",
+          "goal": "You play the étude op. 100 no. 1",
+          "strands": ["technique"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You play the étude op. 100 no. 1."]
+            }
+          ]
+        },
+        {
+          "id": "s7.7",
+          "title": "Ragtime Bass",
+          "goal": "You play the “oom-pah” bass",
+          "strands": ["harmony", "technique"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You play the “oom-pah” bass."]
+            }
+          ]
+        },
+        {
+          "id": "s7.8",
+          "title": "William Tell – Galop Theme",
+          "goal": "You play Rossini's galop in a simplified version",
+          "strands": ["reading", "rhythm", "technique", "ear", "harmony", "creative"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You play Rossini's galop in a simplified version."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s7.9",
+          "title": "Sight-Reading in Two Parts",
+          "goal": "You sight-read duets with the app",
+          "strands": ["reading"],
+          "estimatedMinutes": 10,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": ["This lesson is in progress and will follow soon. Its goal: You sight-read duets with the app."]
+            }
+          ]
+        },
+        {
+          "id": "s7.10",
+          "title": "Stage 7 Finale",
+          "goal": "You play a simplified “The Entertainer” (A section)",
+          "strands": ["reading", "rhythm", "technique", "ear", "harmony", "creative"],
+          "estimatedMinutes": 10,
+          "isStageFinal": true,
+          "steps": [
+            {
+              "type": "explain",
+              "title": "Coming Soon",
+              "paragraphs": [
+                "This lesson is in progress and will follow soon. Its goal: You play a simplified “The Entertainer” (A section)."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
