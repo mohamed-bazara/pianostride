@@ -1,6 +1,6 @@
 # Names and logos
 
-The license of the code gives you no rights to the following, and no permission to use them is implied:
+The license of the code (GPL-3.0, with the additional terms in [NOTICE.md](NOTICE.md)) gives you no rights to the following, and no permission to use them is implied:
 
 - the name “Pianostride” and names that are confusingly similar to it
 - the app icon, the logo and the menu bar or toolbar symbols that identify Pianostride

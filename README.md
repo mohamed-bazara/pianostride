@@ -76,10 +76,11 @@ Parts of the documentation and the code comments were translated from German by 
 
 ## License
 
-Pianostride is **source-available** under the [PolyForm Shield License 1.0.0](LICENSE.md): you may download, use, change
-and share it for free, but not offer a product that competes with it, whether paid or free. That is not an “open source”
-license in the sense of the Open Source Initiative. The name, the logo and the app icon are excluded, see
-[TRADEMARKS.md](TRADEMARKS.md). All other rights, including selling Pianostride, stay with Mohamed Bazara.
+Pianostride is open source under the [GNU General Public License v3.0](LICENSE): you may use, change, share and also
+sell it. If you pass on a version, changed or not, you must provide its source code under the same license.
+
+The name “Pianostride”, the logo and the app icon are not part of that license. A changed version needs its own name and
+icon, see [TRADEMARKS.md](TRADEMARKS.md). Copyright and additional terms are in [NOTICE.md](NOTICE.md).
 
 Third-party parts keep their own licenses, see [THIRD-PARTY.md](THIRD-PARTY.md).
 
