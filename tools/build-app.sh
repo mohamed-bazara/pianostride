@@ -1,6 +1,6 @@
 #!/bin/zsh
 # Builds Pianostride.app, signs it with the stable local identity and puts it in
-# build/Pianostride.app. Optional: --install copies it to ~/Applications.
+# build/Pianostride.app. Optional: --install copies it to /Applications.
 # Usage: tools/build-app.sh [Debug|Release] [--install] [--open]
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
@@ -35,9 +35,9 @@ if [[ " $* " == *" --install "* ]]; then
     echo "Not installed: the app is running. Please quit it and install again."
     exit 3
   fi
-  mkdir -p "$HOME/Applications" && rm -rf "$HOME/Applications/Pianostride.app" && ditto "$APP" "$HOME/Applications/Pianostride.app"
-  echo "Installed: ~/Applications/Pianostride.app"
+  rm -rf "/Applications/Pianostride.app" && ditto "$APP" "/Applications/Pianostride.app"
+  echo "Installed: /Applications/Pianostride.app"
 fi
 if [[ " $* " == *" --open "* ]]; then
-  if [[ " $* " == *" --install "* ]]; then open "$HOME/Applications/Pianostride.app"; else open "$APP"; fi
+  if [[ " $* " == *" --install "* ]]; then open "/Applications/Pianostride.app"; else open "$APP"; fi
 fi

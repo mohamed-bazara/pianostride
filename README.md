@@ -42,7 +42,7 @@ You need Xcode 26 or newer and [XcodeGen](https://github.com/yonaskolb/XcodeGen)
 tools/build-app.sh Release --install --open
 ```
 
-This builds the app, signs it for this Mac and copies it to `~/Applications`. If you build more often, run
+This builds the app, signs it for this Mac and copies it to `/Applications`. If you build more often, run
 `tools/signing/setup-signing.sh` once: with a stable signature macOS keeps the microphone permission between builds.
 
 Tests:
